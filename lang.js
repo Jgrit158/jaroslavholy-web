@@ -1,6 +1,6 @@
 /* ============================================================
-   lang.js — Jazykové překlady / Language translations
-   jaroslavholy.cz — CS / EN / DE
+   lang.js - Jazykové překlady / Language translations
+   jaroslavholy.cz - CS / EN / DE
    ============================================================ */
 
 const TRANSLATIONS = {
@@ -24,7 +24,7 @@ const TRANSLATIONS = {
     'nav.cta':         'Poptat projekt',
     'nav.mobile.cta':  'Poptat projekt',
 
-    /* HERO — index */
+    /* HERO - index */
     'hero.tag':          'Weby · Video · Foto · Plzeň',
     'hero.meta.years':   'let praxe',
     'hero.meta.clients': 'klientů',
@@ -45,13 +45,13 @@ const TRANSLATIONS = {
     'ticker.7': 'Weby & SEO',
     'ticker.8': 'Shoptet e-shopy',
 
-    /* WORK — index */
+    /* WORK - index */
     'work.eyebrow':      'Vybraná práce',
     'work.link':         'Celé portfolio <span class="arr"></span>',
     'work.type.product': 'Produktová fotografie',
     'work.type.jewelry': 'Šperky & lifestyle',
 
-    /* SERVICES — index */
+    /* SERVICES - index */
     'services.eyebrow': 'Služby',
     'svc1.name': 'Produktová<br>fotografie',
     'svc1.desc': 'E-shop, kampaně,<br>detailní záběry',
@@ -73,23 +73,23 @@ const TRANSLATIONS = {
     'test.3.quote': '"Do toho co dělá dává srdce. Pokud hledáte originalitu a obrovskou profesionalitu, Jára je jasná volba."',
     'test.3.role':  'Kouč osobního rozvoje',
 
-    /* CTA — index */
+    /* CTA - index */
     'cta.title': 'Máte<br>projekt?<br><em>Pojďme<br>na to.</em>',
     'cta.desc':  'Napište mi nebo zavolejte. Ozvu se do 24 hodin a probereme jak vám mohu pomoct vytvořit obsah, který prodává.',
     'cta.btn':   'Nezávazně poptat <span class="arr"></span>',
 
     /* ABOUT PAGE */
     'about.eyebrow': 'O mně',
-    'about.role':    'Fotograf, videograf a tvůrce webů s více než 20 lety zkušeností. Specializuji se na weby na míru, firemní a produktová videa a produktovou fotografii — s důrazem na výsledky, které prodávají.',
+    'about.role':    'Fotograf, videograf a tvůrce webů s více než 20 lety zkušeností. Specializuji se na weby na míru, firemní a produktová videa a produktovou fotografii - s důrazem na výsledky, které prodávají.',
     'about.link':    'Poptat projekt <span class="arr"></span>',
     'about.bio.eyebrow': 'Příběh',
-    'about.bio': 'Jmenuji se <strong>Jaroslav Holý</strong> a vizuální tvorba je mou vášní již přes 20 let. Začínal jsem jako samostatný fotograf, ale postupem času se z mé práce vyvinula malá agentura nabízející komplexní vizuální služby.<br><br>Specializuji se na weby, firemní a produktová videa, produktovou fotografii a obsah pro sociální sítě. Spolupracuji se značkami různých velikostí — od malých podnikatelů po velké korporace jako Sony DADC, Metrostav nebo Pilsen Steel.<br><br>Kromě fotografie a videa stavím <a href="tvorba-webu-seo.html">weby a e-shopy</a> — od webů na míru a SEO až po e-shopy na Shoptetu a Shopify. Řídil jsem například projekt e-shopu <strong>WTB.eu</strong> na Shopify. Díky tomu ode mě dostanete web i obsah v jednom stylu — <a href="ukazky-webu.html">podívejte se na ukázky webů</a>.<br><br>Každý projekt beru jako příležitost vytvořit něco, co přesáhne očekávání klienta — vizuál, který nejen vypadá dobře, ale skutečně funguje.',
+    'about.bio': 'Jmenuji se <strong>Jaroslav Holý</strong> a vizuální tvorba je mou vášní již přes 20 let. Začínal jsem jako samostatný fotograf, ale postupem času se z mé práce vyvinula malá agentura nabízející komplexní vizuální služby.<br><br>Specializuji se na weby, firemní a produktová videa, produktovou fotografii a obsah pro sociální sítě. Spolupracuji se značkami různých velikostí - od malých podnikatelů po velké korporace jako Sony DADC, Metrostav nebo Pilsen Steel.<br><br>Kromě fotografie a videa stavím <a href="tvorba-webu-seo.html">weby a e-shopy</a> - od webů na míru a SEO až po e-shopy na Shoptetu a Shopify. Řídil jsem například projekt e-shopu <strong>WTB.eu</strong> na Shopify. Díky tomu ode mě dostanete web i obsah v jednom stylu - <a href="ukazky-webu.html">podívejte se na ukázky webů</a>.<br><br>Každý projekt beru jako příležitost vytvořit něco, co přesáhne očekávání klienta - vizuál, který nejen vypadá dobře, ale skutečně funguje.',
     'val1.title': 'Preciznost',
     'val1.desc':  'Každý záběr je promyšlený. Věnuji pozornost kompozici, světlu a detailům, které ostatní přehlédnou.',
     'val2.title': 'Individualita',
     'val2.desc':  'Žádné šablony. Každý klient dostane přístup šitý na míru jeho značce a cílům.',
     'val3.title': 'Výsledky',
-    'val3.desc':  'Fotografie a videa vytvářím s jasným cílem — aby fungovaly. Aby prodávaly, zaujaly a budovaly značku.',
+    'val3.desc':  'Fotografie a videa vytvářím s jasným cílem - aby fungovaly. Aby prodávaly, zaujaly a budovaly značku.',
     'about.cta.title': 'Máte<br>projekt?<br><em>Pojďme<br>na to.</em>',
     'about.cta.desc':  'Napište mi nebo zavolejte. Ozvu se do 24 hodin a probereme, jak vám mohu pomoct vytvořit obsah, který prodává.',
     'about.cta.btn':   'Nezávazně poptat <span class="arr"></span>',
@@ -114,13 +114,13 @@ const TRANSLATIONS = {
     'sb2.inc5':  'Verze pro různé platformy',
     'sb2.price.note': 'Závisí na délce a náročnosti produkce',
     'sb3.title': 'Sociální<br><em>sítě</em>',
-    'sb3.desc':  'Pravidelný obsah pro Instagram, Facebook a LinkedIn. Foto, video i reels — vše připravené tak, aby váš profil vypadal konzistentně a profesionálně.',
+    'sb3.desc':  'Pravidelný obsah pro Instagram, Facebook a LinkedIn. Foto, video i reels - vše připravené tak, aby váš profil vypadal konzistentně a profesionálně.',
     'sb3.inc1':  'Obsahová strategie',
     'sb3.inc2':  'Měsíční focení a natáčení',
     'sb3.inc3':  'Editace a postprodukce',
     'sb3.inc4':  'Popisky a hashtagy',
     'sb3.inc5':  'Plánování a publikování',
-    'sb3.price.note': 'Měsíční spolupráce — cena dle rozsahu',
+    'sb3.price.note': 'Měsíční spolupráce - cena dle rozsahu',
     'sb4.title': 'Nemovitosti<br><em>& architektura</em>',
     'sb4.desc':  'Profesionální fotografie interiérů, exteriérů a architektonických projektů. Pro realitní kanceláře, developery i architekty.',
     'sb4.inc1':  'Interiérová a exteriérová fotografie',
@@ -131,8 +131,8 @@ const TRANSLATIONS = {
     'sb4.inc6':  'Rychlé dodání do 48 hodin',
     'sb4.price.note': 'Závisí na velikosti nemovitosti',
     'sb5.title': 'Weby, SEO<br><em>& e-shopy</em>',
-    'sb5.desc': 'Weby na míru, které rychle načítají, dobře vypadají a Google je najde. Postavím nový web od nuly, vyladím SEO stávajícího nebo graficky upravím váš Shoptet e-shop — včetně produktových fotek, které umím nafotit sám.',
-    'sb5.inc1': 'Web na míru — vlastní kód nebo Wix',
+    'sb5.desc': 'Weby na míru, které rychle načítají, dobře vypadají a Google je najde. Postavím nový web od nuly, vyladím SEO stávajícího nebo graficky upravím váš Shoptet e-shop - včetně produktových fotek, které umím nafotit sám.',
+    'sb5.inc1': 'Web na míru - vlastní kód nebo Wix',
     'sb5.inc2': 'SEO optimalizace a technický audit',
     'sb5.inc3': 'Rychlost načítání a mobilní verze',
     'sb5.inc4': 'Grafická úprava Shoptet e-shopu',
@@ -151,7 +151,7 @@ const TRANSLATIONS = {
     'ps3.title': 'Realizace',
     'ps3.desc':  'Focení nebo natáčení na místě. Profesionální přístup, flexibilita a výsledky, které předčí očekávání.',
     'ps4.title': 'Dodání',
-    'ps4.desc':  'Hotové soubory ve všech potřebných formátech doručím typicky do 5–7 pracovních dní.',
+    'ps4.desc':  'Hotové soubory ve všech potřebných formátech doručím typicky do 5-7 pracovních dní.',
     'cta.strip.title': 'Máte projekt?<br><em>Pojďme na to.</em>',
     'cta.strip.btn':   'Nezávazně poptat <span class="arr"></span>',
 
@@ -221,7 +221,7 @@ const TRANSLATIONS = {
     'nav.cta':         'Request project',
     'nav.mobile.cta':  'Request project',
 
-    /* HERO — index */
+    /* HERO - index */
     'hero.tag':          'Web · Video · Photo · Pilsen',
     'hero.meta.years':   'years exp.',
     'hero.meta.clients': 'clients',
@@ -242,13 +242,13 @@ const TRANSLATIONS = {
     'ticker.7': 'Web & SEO',
     'ticker.8': 'Shoptet e-shops',
 
-    /* WORK — index */
+    /* WORK - index */
     'work.eyebrow':      'Selected work',
     'work.link':         'Full portfolio <span class="arr"></span>',
     'work.type.product': 'Product photography',
     'work.type.jewelry': 'Jewellery & lifestyle',
 
-    /* SERVICES — index */
+    /* SERVICES - index */
     'services.eyebrow': 'Services',
     'svc1.name': 'Product<br>photography',
     'svc1.desc': 'E-shop, campaigns,<br>detailed shots',
@@ -270,23 +270,23 @@ const TRANSLATIONS = {
     'test.3.quote': '"He puts his heart into what he does. If you\'re looking for originality and great professionalism, Jára is the clear choice."',
     'test.3.role':  'Personal development coach',
 
-    /* CTA — index */
+    /* CTA - index */
     'cta.title': 'Have a<br>project?<br><em>Let\'s<br>do this.</em>',
     'cta.desc':  'Write or call me. I will get back to you within 24 hours and we will discuss how I can help you create content that sells.',
     'cta.btn':   'Get in touch <span class="arr"></span>',
 
     /* ABOUT PAGE */
     'about.eyebrow': 'About me',
-    'about.role':    'Photographer, videographer and web creator with over 20 years of experience. I specialise in custom websites, corporate and product videos and product photography — with a focus on results that sell.',
+    'about.role':    'Photographer, videographer and web creator with over 20 years of experience. I specialise in custom websites, corporate and product videos and product photography - with a focus on results that sell.',
     'about.link':    'Request project <span class="arr"></span>',
     'about.bio.eyebrow': 'Story',
-    'about.bio': 'My name is <strong>Jaroslav Holý</strong> and visual creation has been my passion for over 20 years. I started as an independent photographer, but over time my work evolved into a small agency offering comprehensive visual services.<br><br>I specialise in websites, corporate and product videos, product photography and social media content. I work with brands of all sizes — from small entrepreneurs to large corporations like Sony DADC, Metrostav or Pilsen Steel.<br><br>Besides photo and video, I build <a href="tvorba-webu-seo.html">websites and e-shops</a> — from custom websites and SEO to e-shops on Shoptet and Shopify. For example, I led the <strong>WTB.eu</strong> e-shop project on Shopify. That way you get the website and its content in one consistent style — <a href="ukazky-webu.html">see website examples</a>.<br><br>I treat every project as an opportunity to create something that exceeds the client\'s expectations — a visual that not only looks great but truly works.',
+    'about.bio': 'My name is <strong>Jaroslav Holý</strong> and visual creation has been my passion for over 20 years. I started as an independent photographer, but over time my work evolved into a small agency offering comprehensive visual services.<br><br>I specialise in websites, corporate and product videos, product photography and social media content. I work with brands of all sizes - from small entrepreneurs to large corporations like Sony DADC, Metrostav or Pilsen Steel.<br><br>Besides photo and video, I build <a href="tvorba-webu-seo.html">websites and e-shops</a> - from custom websites and SEO to e-shops on Shoptet and Shopify. For example, I led the <strong>WTB.eu</strong> e-shop project on Shopify. That way you get the website and its content in one consistent style - <a href="ukazky-webu.html">see website examples</a>.<br><br>I treat every project as an opportunity to create something that exceeds the client\'s expectations - a visual that not only looks great but truly works.',
     'val1.title': 'Precision',
     'val1.desc':  'Every shot is considered. I pay attention to composition, light and details that others overlook.',
     'val2.title': 'Individuality',
     'val2.desc':  'No templates. Every client gets an approach tailored to their brand and goals.',
     'val3.title': 'Results',
-    'val3.desc':  'I create photos and videos with a clear purpose — to work. To sell, attract attention and build the brand.',
+    'val3.desc':  'I create photos and videos with a clear purpose - to work. To sell, attract attention and build the brand.',
     'about.cta.title': 'Have a<br>project?<br><em>Let\'s<br>do this.</em>',
     'about.cta.desc':  'Write or call me. I will get back to you within 24 hours and we will discuss how I can help you create content that sells.',
     'about.cta.btn':   'Get in touch <span class="arr"></span>',
@@ -311,13 +311,13 @@ const TRANSLATIONS = {
     'sb2.inc5':  'Versions for different platforms',
     'sb2.price.note': 'Depends on length and production complexity',
     'sb3.title': 'Social<br><em>media</em>',
-    'sb3.desc':  'Regular content for Instagram, Facebook and LinkedIn. Photos, videos and reels — all prepared so your profile looks consistent and professional.',
+    'sb3.desc':  'Regular content for Instagram, Facebook and LinkedIn. Photos, videos and reels - all prepared so your profile looks consistent and professional.',
     'sb3.inc1':  'Content strategy',
     'sb3.inc2':  'Monthly shooting and filming',
     'sb3.inc3':  'Editing and post-production',
     'sb3.inc4':  'Captions and hashtags',
     'sb3.inc5':  'Planning and publishing',
-    'sb3.price.note': 'Monthly collaboration — price by scope',
+    'sb3.price.note': 'Monthly collaboration - price by scope',
     'sb4.title': 'Real estate<br><em>& architecture</em>',
     'sb4.desc':  'Professional photography of interiors, exteriors and architectural projects. For real estate agencies, developers and architects.',
     'sb4.inc1':  'Interior and exterior photography',
@@ -328,8 +328,8 @@ const TRANSLATIONS = {
     'sb4.inc6':  'Fast delivery within 48 hours',
     'sb4.price.note': 'Depends on the size of the property',
     'sb5.title': 'Websites, SEO<br><em>& e-shops</em>',
-    'sb5.desc': 'Custom websites that load fast, look great and get found on Google. I build new sites from scratch, fine-tune the SEO of existing ones, or redesign your Shoptet e-shop — including product photos I can shoot myself.',
-    'sb5.inc1': 'Custom website — hand-coded or Wix',
+    'sb5.desc': 'Custom websites that load fast, look great and get found on Google. I build new sites from scratch, fine-tune the SEO of existing ones, or redesign your Shoptet e-shop - including product photos I can shoot myself.',
+    'sb5.inc1': 'Custom website - hand-coded or Wix',
     'sb5.inc2': 'SEO optimisation and technical audit',
     'sb5.inc3': 'Loading speed and mobile version',
     'sb5.inc4': 'Shoptet e-shop visual redesign',
@@ -348,7 +348,7 @@ const TRANSLATIONS = {
     'ps3.title': 'Production',
     'ps3.desc':  'Shooting or filming on location. Professional approach, flexibility and results that exceed expectations.',
     'ps4.title': 'Delivery',
-    'ps4.desc':  'Finished files in all required formats, typically delivered within 5–7 working days.',
+    'ps4.desc':  'Finished files in all required formats, typically delivered within 5-7 working days.',
     'cta.strip.title': 'Have a project?<br><em>Let\'s do this.</em>',
     'cta.strip.btn':   'Get in touch <span class="arr"></span>',
 
@@ -418,7 +418,7 @@ const TRANSLATIONS = {
     'nav.cta':         'Projekt anfragen',
     'nav.mobile.cta':  'Projekt anfragen',
 
-    /* HERO — index */
+    /* HERO - index */
     'hero.tag':          'Web · Video · Foto · Pilsen',
     'hero.meta.years':   'Jahre Erf.',
     'hero.meta.clients': 'Kunden',
@@ -439,13 +439,13 @@ const TRANSLATIONS = {
     'ticker.7': 'Web & SEO',
     'ticker.8': 'Shoptet-Shops',
 
-    /* WORK — index */
+    /* WORK - index */
     'work.eyebrow':      'Ausgewählte Arbeiten',
     'work.link':         'Gesamtes Portfolio <span class="arr"></span>',
     'work.type.product': 'Produktfotografie',
     'work.type.jewelry': 'Schmuck & Lifestyle',
 
-    /* SERVICES — index */
+    /* SERVICES - index */
     'services.eyebrow': 'Leistungen',
     'svc1.name': 'Produkt-<br>fotografie',
     'svc1.desc': 'E-Shop, Kampagnen,<br>Detailaufnahmen',
@@ -467,23 +467,23 @@ const TRANSLATIONS = {
     'test.3.quote': '"Er steckt sein Herz in das, was er tut. Wenn Sie Originalität und großartige Professionalität suchen, ist Jára die klare Wahl."',
     'test.3.role':  'Persönlichkeitsentwicklungscoach',
 
-    /* CTA — index */
+    /* CTA - index */
     'cta.title': 'Haben Sie<br>ein Projekt?<br><em>Los<br>geht\'s.</em>',
     'cta.desc':  'Schreiben oder rufen Sie mich an. Ich melde mich innerhalb von 24 Stunden und wir besprechen, wie ich Ihnen helfen kann, Inhalte zu erstellen, die verkaufen.',
     'cta.btn':   'Unverbindlich anfragen <span class="arr"></span>',
 
     /* ABOUT PAGE */
     'about.eyebrow': 'Über mich',
-    'about.role':    'Fotograf, Videograf und Webentwickler mit über 20 Jahren Erfahrung. Ich spezialisiere mich auf individuelle Websites, Unternehmens- und Produktvideos sowie Produktfotografie — mit Fokus auf Ergebnisse, die verkaufen.',
+    'about.role':    'Fotograf, Videograf und Webentwickler mit über 20 Jahren Erfahrung. Ich spezialisiere mich auf individuelle Websites, Unternehmens- und Produktvideos sowie Produktfotografie - mit Fokus auf Ergebnisse, die verkaufen.',
     'about.link':    'Projekt anfragen <span class="arr"></span>',
     'about.bio.eyebrow': 'Geschichte',
-    'about.bio': 'Mein Name ist <strong>Jaroslav Holý</strong> und visuelle Kreation ist meine Leidenschaft seit über 20 Jahren. Ich begann als selbstständiger Fotograf, aber im Laufe der Zeit entwickelte sich meine Arbeit zu einer kleinen Agentur, die umfassende visuelle Dienstleistungen anbietet.<br><br>Ich spezialisiere mich auf Websites, Unternehmens- und Produktvideos, Produktfotografie und Social-Media-Inhalte. Ich arbeite mit Marken aller Größen — von kleinen Unternehmern bis zu großen Konzernen wie Sony DADC, Metrostav oder Pilsen Steel.<br><br>Neben Foto und Video baue ich <a href="tvorba-webu-seo.html">Websites und Onlineshops</a> — von individuellen Websites und SEO bis zu Shops auf Shoptet und Shopify. So habe ich etwa das Shop-Projekt <strong>WTB.eu</strong> auf Shopify geleitet. Sie bekommen Website und Inhalte in einem einheitlichen Stil — <a href="ukazky-webu.html">Website-Beispiele ansehen</a>.<br><br>Jedes Projekt betrachte ich als Chance, etwas zu schaffen, das die Erwartungen des Kunden übertrifft — ein Bild, das nicht nur gut aussieht, sondern wirklich funktioniert.',
+    'about.bio': 'Mein Name ist <strong>Jaroslav Holý</strong> und visuelle Kreation ist meine Leidenschaft seit über 20 Jahren. Ich begann als selbstständiger Fotograf, aber im Laufe der Zeit entwickelte sich meine Arbeit zu einer kleinen Agentur, die umfassende visuelle Dienstleistungen anbietet.<br><br>Ich spezialisiere mich auf Websites, Unternehmens- und Produktvideos, Produktfotografie und Social-Media-Inhalte. Ich arbeite mit Marken aller Größen - von kleinen Unternehmern bis zu großen Konzernen wie Sony DADC, Metrostav oder Pilsen Steel.<br><br>Neben Foto und Video baue ich <a href="tvorba-webu-seo.html">Websites und Onlineshops</a> - von individuellen Websites und SEO bis zu Shops auf Shoptet und Shopify. So habe ich etwa das Shop-Projekt <strong>WTB.eu</strong> auf Shopify geleitet. Sie bekommen Website und Inhalte in einem einheitlichen Stil - <a href="ukazky-webu.html">Website-Beispiele ansehen</a>.<br><br>Jedes Projekt betrachte ich als Chance, etwas zu schaffen, das die Erwartungen des Kunden übertrifft - ein Bild, das nicht nur gut aussieht, sondern wirklich funktioniert.',
     'val1.title': 'Präzision',
     'val1.desc':  'Jede Aufnahme ist durchdacht. Ich achte auf Komposition, Licht und Details, die andere übersehen.',
     'val2.title': 'Individualität',
     'val2.desc':  'Keine Vorlagen. Jeder Kunde erhält einen Ansatz, der auf seine Marke und Ziele zugeschnitten ist.',
     'val3.title': 'Ergebnisse',
-    'val3.desc':  'Ich erstelle Fotos und Videos mit einem klaren Ziel — damit sie funktionieren. Damit sie verkaufen, Aufmerksamkeit erregen und die Marke aufbauen.',
+    'val3.desc':  'Ich erstelle Fotos und Videos mit einem klaren Ziel - damit sie funktionieren. Damit sie verkaufen, Aufmerksamkeit erregen und die Marke aufbauen.',
     'about.cta.title': 'Haben Sie<br>ein Projekt?<br><em>Los<br>geht\'s.</em>',
     'about.cta.desc':  'Schreiben oder rufen Sie mich an. Ich melde mich innerhalb von 24 Stunden und wir besprechen, wie ich Ihnen helfen kann, Inhalte zu erstellen, die verkaufen.',
     'about.cta.btn':   'Unverbindlich anfragen <span class="arr"></span>',
@@ -508,13 +508,13 @@ const TRANSLATIONS = {
     'sb2.inc5':  'Versionen für verschiedene Plattformen',
     'sb2.price.note': 'Abhängig von Länge und Produktionskomplexität',
     'sb3.title': 'Social<br><em>Media</em>',
-    'sb3.desc':  'Regelmäßige Inhalte für Instagram, Facebook und LinkedIn. Fotos, Videos und Reels — alles so vorbereitet, dass Ihr Profil konsistent und professionell aussieht.',
+    'sb3.desc':  'Regelmäßige Inhalte für Instagram, Facebook und LinkedIn. Fotos, Videos und Reels - alles so vorbereitet, dass Ihr Profil konsistent und professionell aussieht.',
     'sb3.inc1':  'Content-Strategie',
     'sb3.inc2':  'Monatliche Foto- und Videoaufnahmen',
     'sb3.inc3':  'Bearbeitung und Postproduktion',
     'sb3.inc4':  'Bildunterschriften und Hashtags',
     'sb3.inc5':  'Planung und Veröffentlichung',
-    'sb3.price.note': 'Monatliche Zusammenarbeit — Preis nach Umfang',
+    'sb3.price.note': 'Monatliche Zusammenarbeit - Preis nach Umfang',
     'sb4.title': 'Immobilien<br><em>& Architektur</em>',
     'sb4.desc':  'Professionelle Fotografie von Innenräumen, Außenbereichen und architektonischen Projekten. Für Immobilienmakler, Bauträger und Architekten.',
     'sb4.inc1':  'Innen- und Außenfotografie',
@@ -525,8 +525,8 @@ const TRANSLATIONS = {
     'sb4.inc6':  'Schnelle Lieferung innerhalb 48 Stunden',
     'sb4.price.note': 'Abhängig von der Größe der Immobilie',
     'sb5.title': 'Websites, SEO<br><em>& Onlineshops</em>',
-    'sb5.desc': 'Individuelle Websites, die schnell laden, gut aussehen und bei Google gefunden werden. Ich baue neue Websites von Grund auf, optimiere die SEO bestehender Seiten oder gestalte Ihren Shoptet-Shop neu — inklusive Produktfotos, die ich selbst fotografiere.',
-    'sb5.inc1': 'Individuelle Website — eigener Code oder Wix',
+    'sb5.desc': 'Individuelle Websites, die schnell laden, gut aussehen und bei Google gefunden werden. Ich baue neue Websites von Grund auf, optimiere die SEO bestehender Seiten oder gestalte Ihren Shoptet-Shop neu - inklusive Produktfotos, die ich selbst fotografiere.',
+    'sb5.inc1': 'Individuelle Website - eigener Code oder Wix',
     'sb5.inc2': 'SEO-Optimierung und technisches Audit',
     'sb5.inc3': 'Ladegeschwindigkeit und mobile Version',
     'sb5.inc4': 'Grafische Überarbeitung des Shoptet-Shops',
@@ -545,7 +545,7 @@ const TRANSLATIONS = {
     'ps3.title': 'Realisierung',
     'ps3.desc':  'Fotografieren oder Filmen vor Ort. Professioneller Ansatz, Flexibilität und Ergebnisse, die die Erwartungen übertreffen.',
     'ps4.title': 'Lieferung',
-    'ps4.desc':  'Fertige Dateien in allen erforderlichen Formaten, typischerweise innerhalb von 5–7 Werktagen geliefert.',
+    'ps4.desc':  'Fertige Dateien in allen erforderlichen Formaten, typischerweise innerhalb von 5-7 Werktagen geliefert.',
     'cta.strip.title': 'Haben Sie ein Projekt?<br><em>Los geht\'s.</em>',
     'cta.strip.btn':   'Unverbindlich anfragen <span class="arr"></span>',
 

@@ -23,6 +23,7 @@ const TRANSLATIONS = {
     'hero.item2':        'Promo video',
     'hero.item3':        'Sociální sítě',
     'hero.item4':        'Nemovitosti',
+    'hero.item5': 'Weby & SEO',
 
     /* TICKER */
     'ticker.1': 'Produktová fotografie',
@@ -31,6 +32,8 @@ const TRANSLATIONS = {
     'ticker.4': 'Nemovitosti',
     'ticker.5': 'Brand building',
     'ticker.6': 'Foto kurzy',
+    'ticker.7': 'Weby & SEO',
+    'ticker.8': 'Shoptet e-shopy',
 
     /* WORK — index */
     'work.eyebrow':      'Vybraná práce',
@@ -48,6 +51,8 @@ const TRANSLATIONS = {
     'svc3.desc': 'Obsah pro Instagram,<br>Facebook, LinkedIn',
     'svc4.name': 'Nemovitosti<br>& architektura',
     'svc4.desc': 'Interiéry, exteriéry,<br>vizualizace',
+    'svc5.name': 'Weby<br>& SEO',
+    'svc5.desc': 'Weby na míru, SEO,<br>Shoptet e-shopy',
 
     /* TESTIMONIALS */
     'test.count':   '03 reference',
@@ -115,6 +120,16 @@ const TRANSLATIONS = {
     'sb4.inc5':  'Vizualizace interiéru',
     'sb4.inc6':  'Rychlé dodání do 48 hodin',
     'sb4.price.note': 'Závisí na velikosti nemovitosti',
+    'sb5.title': 'Weby, SEO<br><em>& e-shopy</em>',
+    'sb5.desc': 'Weby na míru, které rychle načítají, dobře vypadají a Google je najde. Postavím nový web od nuly, vyladím SEO stávajícího nebo graficky upravím váš Shoptet e-shop — včetně produktových fotek, které umím nafotit sám.',
+    'sb5.inc1': 'Web na míru — vlastní kód nebo Wix',
+    'sb5.inc2': 'SEO optimalizace a technický audit',
+    'sb5.inc3': 'Rychlost načítání a mobilní verze',
+    'sb5.inc4': 'Grafická úprava Shoptet e-shopu',
+    'sb5.inc5': 'Jazykové mutace (CZ · EN · DE)',
+    'sb5.inc6': 'Napojení Google Analytics & Search Console',
+    'sb5.visual': 'Web na míru<br><em>& SEO</em>',
+    'sb5.price.note': 'SEO audit a úpravy Shoptetu dle rozsahu',
     'sb.cta':         'Poptat <span class="arr"></span>',
     'sb.price.label': 'Cena od',
     'process.eyebrow':  'Jak to funguje',
@@ -170,6 +185,7 @@ const TRANSLATIONS = {
     'form.type.opt2':       'Promo & produkt video',
     'form.type.opt3':       'Sociální sítě',
     'form.type.opt4':       'Nemovitosti & architektura',
+    'form.type.opt6': 'Web, SEO, Shoptet e-shop',
     'form.type.opt5':       'Jiné',
     'form.message.ph':      'Popište váš projekt, termín a případný rozpočet...',
     'form.submit':          'Odeslat poptávku <span class="arr"></span>',
@@ -194,6 +210,7 @@ const TRANSLATIONS = {
     'hero.item2':        'Promo video',
     'hero.item3':        'Social media',
     'hero.item4':        'Real estate',
+    'hero.item5': 'Web & SEO',
 
     /* TICKER */
     'ticker.1': 'Product photography',
@@ -202,6 +219,8 @@ const TRANSLATIONS = {
     'ticker.4': 'Real estate',
     'ticker.5': 'Brand building',
     'ticker.6': 'Photo workshops',
+    'ticker.7': 'Web & SEO',
+    'ticker.8': 'Shoptet e-shops',
 
     /* WORK — index */
     'work.eyebrow':      'Selected work',
@@ -219,6 +238,8 @@ const TRANSLATIONS = {
     'svc3.desc': 'Content for Instagram,<br>Facebook, LinkedIn',
     'svc4.name': 'Real estate<br>& architecture',
     'svc4.desc': 'Interiors, exteriors,<br>visualizations',
+    'svc5.name': 'Websites<br>& SEO',
+    'svc5.desc': 'Custom websites, SEO,<br>Shoptet e-shops',
 
     /* TESTIMONIALS */
     'test.count':   '03 testimonials',
@@ -286,6 +307,16 @@ const TRANSLATIONS = {
     'sb4.inc5':  'Interior visualizations',
     'sb4.inc6':  'Fast delivery within 48 hours',
     'sb4.price.note': 'Depends on the size of the property',
+    'sb5.title': 'Websites, SEO<br><em>& e-shops</em>',
+    'sb5.desc': 'Custom websites that load fast, look great and get found on Google. I build new sites from scratch, fine-tune the SEO of existing ones, or redesign your Shoptet e-shop — including product photos I can shoot myself.',
+    'sb5.inc1': 'Custom website — hand-coded or Wix',
+    'sb5.inc2': 'SEO optimisation and technical audit',
+    'sb5.inc3': 'Loading speed and mobile version',
+    'sb5.inc4': 'Shoptet e-shop visual redesign',
+    'sb5.inc5': 'Language versions (CZ · EN · DE)',
+    'sb5.inc6': 'Google Analytics & Search Console setup',
+    'sb5.visual': 'Custom web<br><em>& SEO</em>',
+    'sb5.price.note': 'SEO audits and Shoptet work priced by scope',
     'sb.cta':         'Request <span class="arr"></span>',
     'sb.price.label': 'Starting from',
     'process.eyebrow':  'How it works',
@@ -341,6 +372,7 @@ const TRANSLATIONS = {
     'form.type.opt2':       'Promo & product video',
     'form.type.opt3':       'Social media',
     'form.type.opt4':       'Real estate & architecture',
+    'form.type.opt6': 'Website, SEO, Shoptet e-shop',
     'form.type.opt5':       'Other',
     'form.message.ph':      'Describe your project, timeline and budget...',
     'form.submit':          'Send inquiry <span class="arr"></span>',
@@ -365,6 +397,7 @@ const TRANSLATIONS = {
     'hero.item2':        'Promo-Video',
     'hero.item3':        'Social Media',
     'hero.item4':        'Immobilien',
+    'hero.item5': 'Web & SEO',
 
     /* TICKER */
     'ticker.1': 'Produktfotografie',
@@ -373,6 +406,8 @@ const TRANSLATIONS = {
     'ticker.4': 'Immobilien',
     'ticker.5': 'Markenaufbau',
     'ticker.6': 'Foto-Workshops',
+    'ticker.7': 'Web & SEO',
+    'ticker.8': 'Shoptet-Shops',
 
     /* WORK — index */
     'work.eyebrow':      'Ausgewählte Arbeiten',
@@ -390,6 +425,8 @@ const TRANSLATIONS = {
     'svc3.desc': 'Inhalte für Instagram,<br>Facebook, LinkedIn',
     'svc4.name': 'Immobilien<br>& Architektur',
     'svc4.desc': 'Innen, außen,<br>Visualisierungen',
+    'svc5.name': 'Websites<br>& SEO',
+    'svc5.desc': 'Individuelle Websites, SEO,<br>Shoptet-Shops',
 
     /* TESTIMONIALS */
     'test.count':   '03 Referenzen',
@@ -457,6 +494,16 @@ const TRANSLATIONS = {
     'sb4.inc5':  'Innenraumvisualisierungen',
     'sb4.inc6':  'Schnelle Lieferung innerhalb 48 Stunden',
     'sb4.price.note': 'Abhängig von der Größe der Immobilie',
+    'sb5.title': 'Websites, SEO<br><em>& Onlineshops</em>',
+    'sb5.desc': 'Individuelle Websites, die schnell laden, gut aussehen und bei Google gefunden werden. Ich baue neue Websites von Grund auf, optimiere die SEO bestehender Seiten oder gestalte Ihren Shoptet-Shop neu — inklusive Produktfotos, die ich selbst fotografiere.',
+    'sb5.inc1': 'Individuelle Website — eigener Code oder Wix',
+    'sb5.inc2': 'SEO-Optimierung und technisches Audit',
+    'sb5.inc3': 'Ladegeschwindigkeit und mobile Version',
+    'sb5.inc4': 'Grafische Überarbeitung des Shoptet-Shops',
+    'sb5.inc5': 'Sprachversionen (CZ · EN · DE)',
+    'sb5.inc6': 'Einrichtung von Google Analytics & Search Console',
+    'sb5.visual': 'Individuelle Website<br><em>& SEO</em>',
+    'sb5.price.note': 'SEO-Audit und Shoptet-Anpassungen nach Umfang',
     'sb.cta':         'Anfragen <span class="arr"></span>',
     'sb.price.label': 'Ab',
     'process.eyebrow':  'So funktioniert es',
@@ -512,6 +559,7 @@ const TRANSLATIONS = {
     'form.type.opt2':       'Promo & Produktvideo',
     'form.type.opt3':       'Social Media',
     'form.type.opt4':       'Immobilien & Architektur',
+    'form.type.opt6': 'Website, SEO, Shoptet-Shop',
     'form.type.opt5':       'Sonstiges',
     'form.message.ph':      'Beschreiben Sie Ihr Projekt, Zeitplan und Budget...',
     'form.submit':          'Anfrage senden <span class="arr"></span>',

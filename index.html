@@ -440,6 +440,21 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,0.06);paddi
 }
 
 
+
+/* ===== HERO animace: vyjetí řádků + rotující slovo ===== */
+.hero-title{animation:none!important}
+.hero-title .hl{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.hero-title .hl>span{display:inline-block;transform:translateY(110%);animation:hlUp 1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero-title .hl:nth-child(2)>span{animation-delay:.14s}
+.hero-title .hl:nth-child(3)>span{animation-delay:.28s}
+@keyframes hlUp{to{transform:none}}
+.hero-title .rot{display:inline-block;position:relative;vertical-align:baseline;clip-path:inset(0 -0.4em 0 -0.1em);transition:width .35s cubic-bezier(.2,.8,.2,1)}
+.hero-title .rot-w{display:inline-block;white-space:nowrap;will-change:transform}
+.hero-title .rot-m{position:absolute;visibility:hidden;white-space:nowrap;left:0;top:0}
+@media(min-width:769px){.hero-title .hl>span{white-space:nowrap}}
+@media(max-width:768px){.hero-title .hl:nth-child(3)>span{display:block}.hero-title .rot{display:block;width:auto!important;transition:none}}
+@media(prefers-reduced-motion:reduce){.hero-title .hl>span{animation:none;transform:none}}
+
 /* ===== HERO varianta C: nadpis nahoře, video 16:9 přes celou šířku ===== */
 .hero-title .line-italic + br{display:none}
 @media(min-width:769px){
@@ -498,10 +513,10 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,0.06);paddi
   <div class="hero-top">
     <div class="hero-left">
       <span class="hero-tag" data-i18n="hero.tag">Fotograf & Video maker · Plzeň</span>
-      <h1 class="hero-title">
-        Visual<br>
-        <span class="line-italic">stories</span><br>
-        that sell
+      <h1 class="hero-title" aria-label="Visual stories that sell">
+        <span class="hl" aria-hidden="true"><span>Visual</span></span>
+        <span class="hl" aria-hidden="true"><span class="line-italic">stories</span></span>
+        <span class="hl" aria-hidden="true"><span>that <span class="rot" id="heroRot"><span class="rot-w">sell</span></span></span></span>
       </h1>
       <div class="hero-meta">
         <div class="hero-meta-item">
@@ -922,6 +937,43 @@ if(burger && mobileNav){
     });
   });
 }
+</script>
+<script>
+/* Rotující slovo v hlavním nadpisu: rychle se protočí, zpomalí a zastaví na "sell", pak se pomalu střídá */
+(function(){
+  var rot=document.getElementById('heroRot'); if(!rot) return;
+  var el=rot.querySelector('.rot-w');
+  var W=['sell','perform','convert','glow','drive','scale','deliver','win','stick','captivate','move','resonate','connect','stand out'];
+  var m=document.createElement('span'); m.className='rot-m'; rot.appendChild(m);
+  function width(w){m.textContent=w; return m.getBoundingClientRect().width;}
+  function setW(w){rot.style.width=Math.ceil(width(w)+2)+'px';}
+  setW('sell');
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var i=0;
+  function swap(w,dur,done){
+    var half=Math.max(30,dur/2);
+    var a=el.animate([{transform:'translateY(0)'},{transform:'translateY(-105%)'}],{duration:half,easing:'cubic-bezier(.6,0,.9,.4)',fill:'forwards'});
+    a.onfinish=function(){
+      el.textContent=w; setW(w);
+      var b=el.animate([{transform:'translateY(105%)'},{transform:'translateY(0)'}],{duration:half,easing:'cubic-bezier(.1,.6,.3,1)',fill:'forwards'});
+      b.onfinish=function(){done&&done();};
+    };
+  }
+  /* fáze 1: automat — rychle, pak zpomaluje, končí na "sell" */
+  var steps=W.slice(1).concat(['sell']);
+  var s=0;
+  function spin(){
+    if(s>=steps.length){ i=0; setTimeout(loop,2600); return; }
+    var p=s/(steps.length-1);
+    var dur=70+Math.pow(p,2.4)*560;
+    var w=steps[s++];
+    swap(w,dur,function(){ setTimeout(spin, Math.pow(p,3)*180); });
+  }
+  /* fáze 2: klidné střídání */
+  function loop(){ i=(i+1)%W.length; swap(W[i],560,function(){ setTimeout(loop,2200); }); }
+  if(document.fonts&&document.fonts.ready){document.fonts.ready.then(function(){setW(el.textContent); setTimeout(spin,1300);});}
+  else setTimeout(spin,1300);
+})();
 </script>
 <script src="lang-sluzby.js"></script>
 <script src="lang.js"></script>

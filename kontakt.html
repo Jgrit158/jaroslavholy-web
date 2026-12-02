@@ -186,6 +186,14 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
 .lang-btn:hover,.lang-btn.active{color:var(--black)}
 .lang-sep{font-size:8px;color:var(--light);pointer-events:none;line-height:1}
 @media(max-width:768px){.lang-switcher{margin-right:10px}}
+
+/* footer service links */
+.foot-svc{background:#0a0a0a;padding:48px 40px 8px;display:grid;grid-template-columns:1fr 3fr;gap:40px}
+.foot-svc-title{font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:rgba(242,240,235,.35)}
+.foot-svc-links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 32px}
+.foot-svc-links a{font-size:12px;letter-spacing:.06em;color:rgba(242,240,235,.6);text-decoration:none;transition:color .2s}
+.foot-svc-links a:hover{color:#f2f0eb}
+@media(max-width:768px){.foot-svc{grid-template-columns:1fr;padding:40px 20px 8px;gap:20px}.foot-svc-links{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -237,7 +245,7 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
   <div class="contact-right">
     <div class="form-eyebrow" data-i18n="form.eyebrow">Poptávka</div>
     <h2 class="form-title" data-i18n="form.title">Poptat<br><em>projekt</em></h2>
-    <form action="mailto:holy.jaroslav@gmail.com" method="POST" enctype="text/plain">
+    <form action="https://formspree.io/f/mdaprvbv" method="POST">
       <div class="form-row">
         <div class="form-field">
           <label class="field-label" for="jmeno"><span data-i18n="form.name.label">Jméno</span> <span class="req">*</span></label>
@@ -264,7 +272,8 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
           <select class="field-input" id="typ" name="typ" required>
             <option value="" disabled selected data-i18n-opt="form.type.ph">Vyberte typ</option>
             <option value="produktova-foto" data-i18n-opt="form.type.opt1">Produktová fotografie</option>
-            <option value="promo-video" data-i18n-opt="form.type.opt2">Promo &amp; produkt video</option>
+            <option value="produktove-video" data-i18n-opt="form.type.opt2">Produktové video</option>
+            <option value="firemni-video" data-i18n-opt="form.type.opt7">Firemní &amp; promo video</option>
             <option value="socialni-site" data-i18n-opt="form.type.opt3">Sociální sítě</option>
             <option value="nemovitosti" data-i18n-opt="form.type.opt4">Nemovitosti &amp; architektura</option>
             <option value="web-seo-shoptet" data-i18n-opt="form.type.opt6">Web, SEO, Shoptet e-shop</option>
@@ -285,6 +294,10 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
 
 </div>
 
+<div class="foot-svc">
+  <div class="foot-svc-title" data-i18n="sp.bc">Služby</div>
+  <div class="foot-svc-links"><a href="produktova-fotografie.html" data-i18n="p.pf.nav">Produktová fotografie</a><a href="produktove-video.html" data-i18n="p.pv.nav">Produktové video</a><a href="firemni-video.html" data-i18n="p.fv.nav">Firemní & promo video</a><a href="socialni-site.html" data-i18n="p.ss.nav">Sociální sítě</a><a href="fotografie-nemovitosti.html" data-i18n="p.nm.nav">Fotografie nemovitostí</a><a href="tvorba-webu-seo.html" data-i18n="p.wb.nav">Weby, SEO & e-shopy</a></div>
+</div>
 <footer>
   <span class="footer-copy">© 2025 Jaroslav Holý · IČO 87574381 · Plzeň</span>
   <div class="footer-links">
@@ -309,6 +322,10 @@ if(burger&&mobileNav){
   mobileNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{burger.classList.remove('open');mobileNav.classList.remove('open')}));
 }
 </script>
+<script>
+(function(){try{var t=new URLSearchParams(location.search).get('typ');var sel=document.getElementById('typ');if(t&&sel&&sel.querySelector('option[value="'+t+'"]')){sel.value=t}}catch(e){}})();
+</script>
+<script src="lang-sluzby.js"></script>
 <script src="lang.js"></script>
 </body>
 </html>

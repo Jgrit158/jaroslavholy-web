@@ -7,6 +7,16 @@ const TRANSLATIONS = {
 
   /* ──────────────────────────────────────── ČEŠTINA ── */
   cs: {
+    'wo.tag.web': 'Web',
+    'wo.type.web': 'Redesign Shoptet e-shopu',
+    'wo.type.corporate': 'Firemní & promo video',
+    'wo.type.productvideo': 'Produktové video',
+    'filter.web': 'Weby',
+    'form.type.opt7': 'Firemní & promo video',
+    'svc6.desc': 'Prezentační, náborová<br>a reklamní videa',
+    'svc6.name': 'Firemní<br>& promo video',
+    'ticker.9': 'Firemní video',
+    'hero.item6': 'Firemní video',
     /* NAV */
     'nav.work':        'Práce',
     'nav.services':    'Služby',
@@ -20,7 +30,7 @@ const TRANSLATIONS = {
     'hero.meta.clients': 'klientů',
     'hero.meta.spec':    'specializace',
     'hero.item1':        'Produktová foto',
-    'hero.item2':        'Promo video',
+    'hero.item2': 'Produkt video',
     'hero.item3':        'Sociální sítě',
     'hero.item4':        'Nemovitosti',
     'hero.item5': 'Weby & SEO',
@@ -45,8 +55,8 @@ const TRANSLATIONS = {
     'services.eyebrow': 'Služby',
     'svc1.name': 'Produktová<br>fotografie',
     'svc1.desc': 'E-shop, kampaně,<br>detailní záběry',
-    'svc2.name': 'Promo &<br>Produkt video',
-    'svc2.desc': 'Reklamní videa<br>pro online i TV',
+    'svc2.name': 'Produktové<br>video',
+    'svc2.desc': 'Krátká studiová videa<br>pro e-shop a reklamy',
     'svc3.name': 'Sociální<br>sítě',
     'svc3.desc': 'Obsah pro Instagram,<br>Facebook, LinkedIn',
     'svc4.name': 'Nemovitosti<br>& architektura',
@@ -182,7 +192,7 @@ const TRANSLATIONS = {
     'form.phone.ph':        '+420 xxx xxx xxx',
     'form.type.ph':         'Vyberte typ',
     'form.type.opt1':       'Produktová fotografie',
-    'form.type.opt2':       'Promo & produkt video',
+    'form.type.opt2': 'Produktové video',
     'form.type.opt3':       'Sociální sítě',
     'form.type.opt4':       'Nemovitosti & architektura',
     'form.type.opt6': 'Web, SEO, Shoptet e-shop',
@@ -194,6 +204,16 @@ const TRANSLATIONS = {
 
   /* ──────────────────────────────────────── ENGLISH ── */
   en: {
+    'wo.tag.web': 'Web',
+    'wo.type.web': 'Shoptet e-shop redesign',
+    'wo.type.corporate': 'Corporate & promo video',
+    'wo.type.productvideo': 'Product video',
+    'filter.web': 'Websites',
+    'form.type.opt7': 'Corporate & promo video',
+    'svc6.desc': 'Presentation, recruitment<br>& ad videos',
+    'svc6.name': 'Corporate<br>& promo video',
+    'ticker.9': 'Corporate video',
+    'hero.item6': 'Corporate video',
     /* NAV */
     'nav.work':        'Work',
     'nav.services':    'Services',
@@ -207,7 +227,7 @@ const TRANSLATIONS = {
     'hero.meta.clients': 'clients',
     'hero.meta.spec':    'specializations',
     'hero.item1':        'Product photo',
-    'hero.item2':        'Promo video',
+    'hero.item2': 'Product video',
     'hero.item3':        'Social media',
     'hero.item4':        'Real estate',
     'hero.item5': 'Web & SEO',
@@ -232,8 +252,8 @@ const TRANSLATIONS = {
     'services.eyebrow': 'Services',
     'svc1.name': 'Product<br>photography',
     'svc1.desc': 'E-shop, campaigns,<br>detailed shots',
-    'svc2.name': 'Promo &<br>product video',
-    'svc2.desc': 'Ad videos<br>for online & TV',
+    'svc2.name': 'Product<br>video',
+    'svc2.desc': 'Short studio videos<br>for e-shops & ads',
     'svc3.name': 'Social<br>media',
     'svc3.desc': 'Content for Instagram,<br>Facebook, LinkedIn',
     'svc4.name': 'Real estate<br>& architecture',
@@ -369,7 +389,7 @@ const TRANSLATIONS = {
     'form.phone.ph':        '+420 xxx xxx xxx',
     'form.type.ph':         'Select type',
     'form.type.opt1':       'Product photography',
-    'form.type.opt2':       'Promo & product video',
+    'form.type.opt2': 'Product video',
     'form.type.opt3':       'Social media',
     'form.type.opt4':       'Real estate & architecture',
     'form.type.opt6': 'Website, SEO, Shoptet e-shop',
@@ -381,6 +401,16 @@ const TRANSLATIONS = {
 
   /* ──────────────────────────────────────── DEUTSCH ── */
   de: {
+    'wo.tag.web': 'Web',
+    'wo.type.web': 'Shoptet-Shop-Redesign',
+    'wo.type.corporate': 'Unternehmens- & Promovideo',
+    'wo.type.productvideo': 'Produktvideo',
+    'filter.web': 'Websites',
+    'form.type.opt7': 'Unternehmens- & Promovideo',
+    'svc6.desc': 'Image-, Recruiting-<br>& Werbevideos',
+    'svc6.name': 'Unternehmens-<br>& Promovideo',
+    'ticker.9': 'Imagefilm',
+    'hero.item6': 'Imagefilm',
     /* NAV */
     'nav.work':        'Arbeit',
     'nav.services':    'Leistungen',
@@ -394,7 +424,7 @@ const TRANSLATIONS = {
     'hero.meta.clients': 'Kunden',
     'hero.meta.spec':    'Spezialisierungen',
     'hero.item1':        'Produktfoto',
-    'hero.item2':        'Promo-Video',
+    'hero.item2': 'Produktvideo',
     'hero.item3':        'Social Media',
     'hero.item4':        'Immobilien',
     'hero.item5': 'Web & SEO',
@@ -419,8 +449,8 @@ const TRANSLATIONS = {
     'services.eyebrow': 'Leistungen',
     'svc1.name': 'Produkt-<br>fotografie',
     'svc1.desc': 'E-Shop, Kampagnen,<br>Detailaufnahmen',
-    'svc2.name': 'Promo &<br>Produktvideo',
-    'svc2.desc': 'Werbevideos<br>für Online & TV',
+    'svc2.name': 'Produkt-<br>video',
+    'svc2.desc': 'Kurze Studiovideos<br>für Shop & Werbung',
     'svc3.name': 'Social<br>Media',
     'svc3.desc': 'Inhalte für Instagram,<br>Facebook, LinkedIn',
     'svc4.name': 'Immobilien<br>& Architektur',
@@ -556,7 +586,7 @@ const TRANSLATIONS = {
     'form.phone.ph':        '+420 xxx xxx xxx',
     'form.type.ph':         'Typ auswählen',
     'form.type.opt1':       'Produktfotografie',
-    'form.type.opt2':       'Promo & Produktvideo',
+    'form.type.opt2': 'Produktvideo',
     'form.type.opt3':       'Social Media',
     'form.type.opt4':       'Immobilien & Architektur',
     'form.type.opt6': 'Website, SEO, Shoptet-Shop',
@@ -571,7 +601,7 @@ const TRANSLATIONS = {
    APPLY TRANSLATIONS
    ============================================================ */
 function applyLang(lang) {
-  const t = TRANSLATIONS[lang] || TRANSLATIONS['cs'];
+  const t = Object.assign({}, TRANSLATIONS[lang] || TRANSLATIONS['cs'], (window.EXTRA_TRANSLATIONS || {})[lang] || {});
 
   /* Text / HTML content */
   document.querySelectorAll('[data-i18n]').forEach(function(el) {

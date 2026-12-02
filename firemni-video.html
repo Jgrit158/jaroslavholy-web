@@ -527,6 +527,8 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
 @media(max-width:1100px){.other{grid-template-columns:repeat(3,1fr)}}
 .svc-header .sb-price,.price-box .sb-price{padding:0!important;border-top:none!important}
 .g-item.contain .g-cap{display:none}
+.gallery.web .g-item{aspect-ratio:16/10}
+.gallery.web .g-item img{object-position:left top}
 @media(max-width:768px){
   .svc-header{grid-template-columns:1fr}
   .svc-header .ph-left{padding:48px 20px 28px;border-right:none;border-bottom:1px solid var(--border)}
@@ -643,7 +645,7 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
 <section class="sec" id="ukazky">
   <div class="sec-head">
     <div><div class="sec-eyebrow" data-i18n="sp.gal.eyebrow">Ukázky práce</div><h2 class="sec-title" data-i18n="sp.gal.title">Vybrané<br><em>projekty</em></h2></div>
-    <a href="prace.html" class="section-link btn btn-line" data-i18n="sp.allwork">Celé portfolio <span class="arr"></span></a>
+    <a href="prace.html" class="btn btn-line" data-i18n="sp.allwork">Celé portfolio <span class="arr"></span></a>
   </div>
   <div class="gallery">
     <div class="g-item"><video muted loop playsinline data-lazy preload="none" aria-label="Showreel — Firemní &amp; promo video, Jaroslav Holý"><source src="showreel.mp4" type="video/mp4"></video><div class="g-cap">Showreel</div></div>

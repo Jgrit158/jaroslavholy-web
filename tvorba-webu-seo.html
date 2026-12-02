@@ -527,6 +527,8 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
 @media(max-width:1100px){.other{grid-template-columns:repeat(3,1fr)}}
 .svc-header .sb-price,.price-box .sb-price{padding:0!important;border-top:none!important}
 .g-item.contain .g-cap{display:none}
+.gallery.web .g-item{aspect-ratio:16/10}
+.gallery.web .g-item img{object-position:left top}
 @media(max-width:768px){
   .svc-header{grid-template-columns:1fr}
   .svc-header .ph-left{padding:48px 20px 28px;border-right:none;border-bottom:1px solid var(--border)}
@@ -643,11 +645,15 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
 <section class="sec" id="ukazky">
   <div class="sec-head">
     <div><div class="sec-eyebrow" data-i18n="sp.gal.eyebrow">Ukázky práce</div><h2 class="sec-title" data-i18n="sp.gal.title">Vybrané<br><em>projekty</em></h2></div>
-    <a href="prace.html" class="section-link btn btn-line" data-i18n="sp.allwork">Celé portfolio <span class="arr"></span></a>
+    <a href="ukazky-webu.html" class="btn btn-dark" data-i18n="ref.more">Všechny ukázky webů <span class="arr"></span></a>
   </div>
-  <div class="gallery cols-2">
-    <div class="g-item contain"><img src="kralovcovi-case-study.jpg" alt="Královcovi — redesign Shoptet e-shopu — Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">Královcovi — redesign Shoptet e-shopu</div></div>
-    <div class="g-item"><div class="sb-browser"><div class="sbb-bar"><span class="sbb-dot"></span><span class="sbb-dot"></span><span class="sbb-dot"></span><span class="sbb-url">jaroslavholy.cz</span></div><div class="sbb-screen"><img src="Hero-banner-1.jpg" alt="jaroslavholy.cz — web na míru — Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="sbb-overlay">Web na míru<br><em>& SEO</em></div></div></div><div class="g-cap">jaroslavholy.cz — web na míru</div></div>
+  <div class="gallery web">
+    <a href="ukazky-webu.html" class="g-item contain" style="display:block"><img src="kralovcovi-case-study.jpg" alt="Královcovi — Shoptet — Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">Královcovi — Shoptet</div></a>
+    <a href="ukazky-webu.html" class="g-item" style="display:block"><img src="web-nadace.jpg" alt="Nadace pro transplantace kostní dřeně — Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">Nadace pro transplantace kostní dřeně</div></a>
+    <a href="ukazky-webu.html" class="g-item" style="display:block"><img src="web-nia.jpg" alt="Nia Tattooing — Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">Nia Tattooing</div></a>
+    <a href="ukazky-webu.html" class="g-item" style="display:block"><img src="web-fotbal.jpg" alt="Elite Football Academy — Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">Elite Football Academy</div></a>
+    <a href="ukazky-webu.html" class="g-item" style="display:block"><img src="web-lzcz.jpg" alt="LZ-CZ — koncept — Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">LZ-CZ — koncept</div></a>
+    <a href="ukazky-webu.html" class="g-item" style="display:block"><img src="web-jaroslavholy.jpg" alt="jaroslavholy.cz — Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">jaroslavholy.cz</div></a>
   </div>
 </section>
 

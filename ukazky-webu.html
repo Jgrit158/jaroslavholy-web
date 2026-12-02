@@ -521,6 +521,20 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
 .svc-header .sb-price,.price-box .sb-price{padding:0!important;border-top:none!important}
 .g-item.contain .g-cap{display:none}
 .gallery.web .g-item{aspect-ratio:16/10}
+.g-vid{border:none;padding:0;cursor:pointer;display:block;width:100%;font:inherit;text-align:left;aspect-ratio:16/9}
+.g-vid.g-reel{aspect-ratio:9/16}
+.gallery.vids .g-item{aspect-ratio:16/9}
+.g-play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(242,240,235,.92);transition:transform .25s ease,background .25s}
+.g-play::after{content:'';position:absolute;left:26px;top:21px;border-left:16px solid #0a0a0a;border-top:11px solid transparent;border-bottom:11px solid transparent}
+.g-vid:hover .g-play{transform:scale(1.1);background:#f2f0eb}
+.reels-head{font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--mid);margin:48px 0 16px;display:flex;align-items:center;gap:10px}
+.reels-head::before{content:'';width:16px;height:1px;background:currentColor}
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.lb{position:fixed;inset:0;z-index:500;background:rgba(10,10,10,.94);display:none;align-items:center;justify-content:center;padding:56px 24px}
+.lb.open{display:flex}
+.lb video{max-width:min(1400px,100%);max-height:100%;width:auto;height:auto;background:#000;outline:none}
+.lb-x{position:absolute;top:16px;right:20px;width:44px;height:44px;border:1px solid rgba(242,240,235,.3);background:none;color:#f2f0eb;font-size:22px;cursor:pointer;line-height:1}
+.lb-x:hover{background:rgba(242,240,235,.1)}
 .gallery.web .g-item img{object-position:left top}
 @media(max-width:768px){
   .svc-header{grid-template-columns:1fr}
@@ -538,6 +552,8 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
   .price-box{padding:24px 20px}
   .price-box .btn{width:100%;justify-content:center}
   .gallery,.gallery.cols-2,.gallery.cols-4{grid-template-columns:1fr 1fr;gap:6px}
+  .reels{grid-template-columns:1fr 1fr;gap:6px}
+  .g-play{width:48px;height:48px;margin:-24px 0 0 -24px}.g-play::after{left:19px;top:15px;border-left-width:13px;border-top-width:9px;border-bottom-width:9px}
   .other{grid-template-columns:1fr 1fr}
   .other a{padding:24px 20px;min-height:150px}
   .hub-grid{grid-template-columns:1fr}
@@ -798,6 +814,13 @@ if(burger&&mobileNav){burger.addEventListener('click',()=>{burger.classList.togg
 /* lazy play videos when visible */
 (function(){var vs=document.querySelectorAll('video[data-lazy]');if(!('IntersectionObserver' in window)){vs.forEach(v=>{v.preload='auto';v.play&&v.play().catch(()=>{})});return}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.preload!=='auto'){v.preload='auto';v.load()}v.play().catch(function(){})}else{v.pause()}})},{rootMargin:'200px'});vs.forEach(function(v){io.observe(v)})})();
+</script>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Video"><button type="button" class="lb-x" id="lbX" aria-label="Zavřít">×</button><video id="lbV" controls playsinline preload="none"></video></div>
+<script>
+(function(){var lb=document.getElementById('lb'),v=document.getElementById('lbV'),x=document.getElementById('lbX');if(!lb)return;
+function close(){v.pause();v.removeAttribute('src');v.load();lb.classList.remove('open');document.body.style.overflow=''}
+document.querySelectorAll('.g-vid').forEach(function(b){b.addEventListener('click',function(){v.poster=b.dataset.poster||'';v.src=b.dataset.full;lb.classList.add('open');document.body.style.overflow='hidden';v.play().catch(function(){})})});
+v.addEventListener('error',function(){var u=v.getAttribute('src')||'';if(u&&u.indexOf('-loop')<0){v.src=u.replace('.mp4','-loop.mp4');v.play().catch(function(){})}});x.addEventListener('click',close);lb.addEventListener('click',function(e){if(e.target===lb)close()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))close()});})();
 </script>
 <script src="lang-sluzby.js"></script>
 <script src="lang.js"></script>

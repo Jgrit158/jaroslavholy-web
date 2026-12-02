@@ -62,7 +62,7 @@ const TRANSLATIONS = {
     'svc4.name': 'Nemovitosti<br>& architektura',
     'svc4.desc': 'Interiéry, exteriéry,<br>vizualizace',
     'svc5.name': 'Weby<br>& SEO',
-    'svc5.desc': 'Weby na míru, SEO,<br>Shoptet e-shopy',
+    'svc5.desc': 'Weby na míru, SEO,<br>Shoptet i Shopify',
 
     /* TESTIMONIALS */
     'test.count':   '03 reference',
@@ -80,10 +80,10 @@ const TRANSLATIONS = {
 
     /* ABOUT PAGE */
     'about.eyebrow': 'O mně',
-    'about.role':    'Fotograf a videograf s více než 20 lety zkušeností. Specializuji se na produktovou fotografii, promo videa a obsah pro sociální sítě — s důrazem na výsledky, které prodávají.',
+    'about.role':    'Fotograf, videograf a tvůrce webů s více než 20 lety zkušeností. Specializuji se na weby na míru, firemní a produktová videa a produktovou fotografii — s důrazem na výsledky, které prodávají.',
     'about.link':    'Poptat projekt <span class="arr"></span>',
     'about.bio.eyebrow': 'Příběh',
-    'about.bio': 'Jmenuji se <strong>Jaroslav Holý</strong> a vizuální tvorba je mou vášní již přes 20 let. Začínal jsem jako samostatný fotograf, ale postupem času se z mé práce vyvinula malá agentura nabízející komplexní vizuální služby.<br><br>Specializuji se na produktovou fotografii, promo videa a obsah pro sociální sítě. Spolupracuji se značkami různých velikostí — od malých podnikatelů po velké korporace jako Sony DADC, Metrostav nebo Pilsen Steel.<br><br>Každý projekt beru jako příležitost vytvořit něco, co přesáhne očekávání klienta — vizuál, který nejen vypadá dobře, ale skutečně funguje.',
+    'about.bio': 'Jmenuji se <strong>Jaroslav Holý</strong> a vizuální tvorba je mou vášní již přes 20 let. Začínal jsem jako samostatný fotograf, ale postupem času se z mé práce vyvinula malá agentura nabízející komplexní vizuální služby.<br><br>Specializuji se na weby, firemní a produktová videa, produktovou fotografii a obsah pro sociální sítě. Spolupracuji se značkami různých velikostí — od malých podnikatelů po velké korporace jako Sony DADC, Metrostav nebo Pilsen Steel.<br><br>Kromě fotografie a videa stavím <a href="tvorba-webu-seo.html">weby a e-shopy</a> — od webů na míru a SEO až po e-shopy na Shoptetu a Shopify. Řídil jsem například projekt e-shopu <strong>WTB.eu</strong> na Shopify. Díky tomu ode mě dostanete web i obsah v jednom stylu — <a href="ukazky-webu.html">podívejte se na ukázky webů</a>.<br><br>Každý projekt beru jako příležitost vytvořit něco, co přesáhne očekávání klienta — vizuál, který nejen vypadá dobře, ale skutečně funguje.',
     'val1.title': 'Preciznost',
     'val1.desc':  'Každý záběr je promyšlený. Věnuji pozornost kompozici, světlu a detailům, které ostatní přehlédnou.',
     'val2.title': 'Individualita',
@@ -259,7 +259,7 @@ const TRANSLATIONS = {
     'svc4.name': 'Real estate<br>& architecture',
     'svc4.desc': 'Interiors, exteriors,<br>visualizations',
     'svc5.name': 'Websites<br>& SEO',
-    'svc5.desc': 'Custom websites, SEO,<br>Shoptet e-shops',
+    'svc5.desc': 'Custom websites, SEO,<br>Shoptet & Shopify',
 
     /* TESTIMONIALS */
     'test.count':   '03 testimonials',
@@ -277,10 +277,10 @@ const TRANSLATIONS = {
 
     /* ABOUT PAGE */
     'about.eyebrow': 'About me',
-    'about.role':    'Photographer and videographer with over 20 years of experience. I specialise in product photography, promo videos and social media content — with a focus on results that sell.',
+    'about.role':    'Photographer, videographer and web creator with over 20 years of experience. I specialise in custom websites, corporate and product videos and product photography — with a focus on results that sell.',
     'about.link':    'Request project <span class="arr"></span>',
     'about.bio.eyebrow': 'Story',
-    'about.bio': 'My name is <strong>Jaroslav Holý</strong> and visual creation has been my passion for over 20 years. I started as an independent photographer, but over time my work evolved into a small agency offering comprehensive visual services.<br><br>I specialise in product photography, promo videos and social media content. I work with brands of all sizes — from small entrepreneurs to large corporations like Sony DADC, Metrostav or Pilsen Steel.<br><br>I treat every project as an opportunity to create something that exceeds the client\'s expectations — a visual that not only looks great but truly works.',
+    'about.bio': 'My name is <strong>Jaroslav Holý</strong> and visual creation has been my passion for over 20 years. I started as an independent photographer, but over time my work evolved into a small agency offering comprehensive visual services.<br><br>I specialise in websites, corporate and product videos, product photography and social media content. I work with brands of all sizes — from small entrepreneurs to large corporations like Sony DADC, Metrostav or Pilsen Steel.<br><br>Besides photo and video, I build <a href="tvorba-webu-seo.html">websites and e-shops</a> — from custom websites and SEO to e-shops on Shoptet and Shopify. For example, I led the <strong>WTB.eu</strong> e-shop project on Shopify. That way you get the website and its content in one consistent style — <a href="ukazky-webu.html">see website examples</a>.<br><br>I treat every project as an opportunity to create something that exceeds the client\'s expectations — a visual that not only looks great but truly works.',
     'val1.title': 'Precision',
     'val1.desc':  'Every shot is considered. I pay attention to composition, light and details that others overlook.',
     'val2.title': 'Individuality',
@@ -456,7 +456,7 @@ const TRANSLATIONS = {
     'svc4.name': 'Immobilien<br>& Architektur',
     'svc4.desc': 'Innen, außen,<br>Visualisierungen',
     'svc5.name': 'Websites<br>& SEO',
-    'svc5.desc': 'Individuelle Websites, SEO,<br>Shoptet-Shops',
+    'svc5.desc': 'Individuelle Websites, SEO,<br>Shoptet & Shopify',
 
     /* TESTIMONIALS */
     'test.count':   '03 Referenzen',
@@ -474,10 +474,10 @@ const TRANSLATIONS = {
 
     /* ABOUT PAGE */
     'about.eyebrow': 'Über mich',
-    'about.role':    'Fotograf und Videograf mit über 20 Jahren Erfahrung. Ich spezialisiere mich auf Produktfotografie, Promo-Videos und Social-Media-Inhalte — mit Fokus auf Ergebnisse, die verkaufen.',
+    'about.role':    'Fotograf, Videograf und Webentwickler mit über 20 Jahren Erfahrung. Ich spezialisiere mich auf individuelle Websites, Unternehmens- und Produktvideos sowie Produktfotografie — mit Fokus auf Ergebnisse, die verkaufen.',
     'about.link':    'Projekt anfragen <span class="arr"></span>',
     'about.bio.eyebrow': 'Geschichte',
-    'about.bio': 'Mein Name ist <strong>Jaroslav Holý</strong> und visuelle Kreation ist meine Leidenschaft seit über 20 Jahren. Ich begann als selbstständiger Fotograf, aber im Laufe der Zeit entwickelte sich meine Arbeit zu einer kleinen Agentur, die umfassende visuelle Dienstleistungen anbietet.<br><br>Ich spezialisiere mich auf Produktfotografie, Promo-Videos und Social-Media-Inhalte. Ich arbeite mit Marken aller Größen — von kleinen Unternehmern bis zu großen Konzernen wie Sony DADC, Metrostav oder Pilsen Steel.<br><br>Jedes Projekt betrachte ich als Chance, etwas zu schaffen, das die Erwartungen des Kunden übertrifft — ein Bild, das nicht nur gut aussieht, sondern wirklich funktioniert.',
+    'about.bio': 'Mein Name ist <strong>Jaroslav Holý</strong> und visuelle Kreation ist meine Leidenschaft seit über 20 Jahren. Ich begann als selbstständiger Fotograf, aber im Laufe der Zeit entwickelte sich meine Arbeit zu einer kleinen Agentur, die umfassende visuelle Dienstleistungen anbietet.<br><br>Ich spezialisiere mich auf Websites, Unternehmens- und Produktvideos, Produktfotografie und Social-Media-Inhalte. Ich arbeite mit Marken aller Größen — von kleinen Unternehmern bis zu großen Konzernen wie Sony DADC, Metrostav oder Pilsen Steel.<br><br>Neben Foto und Video baue ich <a href="tvorba-webu-seo.html">Websites und Onlineshops</a> — von individuellen Websites und SEO bis zu Shops auf Shoptet und Shopify. So habe ich etwa das Shop-Projekt <strong>WTB.eu</strong> auf Shopify geleitet. Sie bekommen Website und Inhalte in einem einheitlichen Stil — <a href="ukazky-webu.html">Website-Beispiele ansehen</a>.<br><br>Jedes Projekt betrachte ich als Chance, etwas zu schaffen, das die Erwartungen des Kunden übertrifft — ein Bild, das nicht nur gut aussieht, sondern wirklich funktioniert.',
     'val1.title': 'Präzision',
     'val1.desc':  'Jede Aufnahme ist durchdacht. Ich achte auf Komposition, Licht und Details, die andere übersehen.',
     'val2.title': 'Individualität',

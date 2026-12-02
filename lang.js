@@ -25,7 +25,7 @@ const TRANSLATIONS = {
     'nav.mobile.cta':  'Poptat projekt',
 
     /* HERO — index */
-    'hero.tag':          'Fotograf & Video maker · Plzeň',
+    'hero.tag':          'Weby · Video · Foto · Plzeň',
     'hero.meta.years':   'let praxe',
     'hero.meta.clients': 'klientů',
     'hero.meta.spec':    'specializace',
@@ -222,7 +222,7 @@ const TRANSLATIONS = {
     'nav.mobile.cta':  'Request project',
 
     /* HERO — index */
-    'hero.tag':          'Photographer & Video maker · Pilsen',
+    'hero.tag':          'Web · Video · Photo · Pilsen',
     'hero.meta.years':   'years exp.',
     'hero.meta.clients': 'clients',
     'hero.meta.spec':    'specializations',
@@ -419,7 +419,7 @@ const TRANSLATIONS = {
     'nav.mobile.cta':  'Projekt anfragen',
 
     /* HERO — index */
-    'hero.tag':          'Fotograf & Videograf · Pilsen',
+    'hero.tag':          'Web · Video · Foto · Pilsen',
     'hero.meta.years':   'Jahre Erf.',
     'hero.meta.clients': 'Kunden',
     'hero.meta.spec':    'Spezialisierungen',

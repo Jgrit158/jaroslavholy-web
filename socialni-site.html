@@ -729,6 +729,8 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
 }
 
 /* ===== IG CASE STUDY ===== */
+.sec-gal-head{padding-bottom:0!important}.sec-gal-head .sec-head{margin-bottom:56px}
+.ig-proj{padding-top:24px!important}
 .ig-case{background:#0a0a0a;color:#f2f0eb;padding:96px 40px;overflow:hidden}
 .ig-case .sec-eyebrow{color:rgba(242,240,235,.5)}
 .ig-case .sec-title{color:#f2f0eb;margin-bottom:28px}
@@ -867,6 +869,42 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
 .pj-t:hover img{transform:scale(1.05)}
 @media(max-width:1000px){.pj,.pj.rev{grid-template-columns:1fr;gap:32px}.pj.rev .pj-info{order:0}.pj-grid{max-width:none}}
 @media(max-width:768px){.pj{padding:40px 0}.pj-wide .pj-grid{grid-template-columns:repeat(3,1fr)}.pj-wide .pj-t:nth-child(10){display:none}}
+
+/* ===== WEDOG ===== */
+.ig-case.wd{background:#2b2a2e}
+.wd .ig-stats div{background:#2b2a2e}
+.wd-pill strong{display:block;font-size:12px;font-weight:500;color:#f4eee6;margin-bottom:3px}
+.wd-pill b{font-size:14px!important;color:#c98a5e;margin-bottom:10px!important;letter-spacing:.1em}
+.wd-ig{display:inline-block;margin-left:20px;color:#f4eee6!important;border-color:rgba(244,238,230,.4)!important}
+.wd-logo{font-family:var(--font-display);font-weight:300;font-size:13px;letter-spacing:.04em;color:#f4eee6}.wd-logo b{font-weight:700;color:#c98a5e}
+.wd-av{background:#2b2a2e}.pf-av.sm.wd-av .wd-logo{font-size:6px}
+.wd-w{position:absolute;left:0;right:0;bottom:0;padding:10px 8px 5px;background:linear-gradient(transparent,rgba(0,0,0,.55));font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:11px;color:#fff}
+.wd-t-terra,.wd-t-dark{display:flex;flex-direction:column;justify-content:center;padding:8px}
+.wd-t-terra{background:#c98a5e;color:#2b2a2e}.wd-t-dark{background:#f2b8c4;color:#2b2a2e}
+.wd-tt{font-family:Georgia,serif;font-style:italic;font-size:15px;line-height:1}
+.wd-tq{font-family:var(--font-display);font-weight:700;font-size:13px;line-height:.95;text-transform:uppercase}
+.wd-tn{position:absolute;left:8px;bottom:6px;font-size:6px;letter-spacing:.2em;text-transform:uppercase}
+.st-kicker.wd-k{background:#c98a5e;color:#fff}
+.st-poll.wd-low{top:74%}
+.wd .tp{background:#1f1e22}
+.wd-card{display:flex;flex-direction:column;background:#f4eee6!important;color:#2b2a2e}
+.wd-ph{flex:1;overflow:hidden}.wd-ph img{width:100%;height:100%;object-fit:cover}
+.wd-card figcaption{position:static!important;padding:14px 18px 18px;font-family:var(--font-body)!important;text-transform:none!important}
+.wd-card b{display:block;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;font-size:clamp(26px,2.4vw,36px);line-height:1}
+.wd-pr{display:block;font-size:10px;color:#8b7d70;margin:5px 0 6px;letter-spacing:.04em}
+.wd-df{display:block;font-size:13px;line-height:1.4}
+.wd-guess figcaption{inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;background:linear-gradient(transparent 40%,rgba(43,42,46,.85));text-transform:none!important}
+.wd-guess b{font-family:Georgia,serif;font-size:clamp(80px,8vw,120px);line-height:.8;color:#f2b8c4}
+.wd-guess span{font-family:var(--font-body);font-size:13px;color:#f4eee6;margin-top:8px}
+.wd-quote{background:#f2b8c4!important;color:#2b2a2e;display:flex;flex-direction:column;justify-content:center;padding:28px}
+.wd-quote blockquote{margin:0;font-family:Georgia,'Times New Roman',serif;font-size:clamp(24px,2.2vw,34px);line-height:1.1}
+.wd-quote em{color:#8a4a2a}
+@media(max-width:768px){
+  .wd-ig{margin:16px 0 0;display:block;width:max-content}
+  .wd-card figcaption{padding:8px 10px 10px}.wd-card b{font-size:6vw}.wd-df{font-size:11px}.wd-pr{font-size:8px}
+  .wd-guess b{font-size:16vw}.wd-guess span{font-size:11px}.wd-guess figcaption{padding:12px}
+  .wd-quote{padding:16px}.wd-quote blockquote{font-size:5.4vw}
+}
 </style>
 </head>
 <body>
@@ -951,9 +989,13 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
   </div>
 </section>
 
+<section class="sec sec-gal-head" id="ukazky">
+  <div class="sec-head">
+    <div><div class="sec-eyebrow" data-i18n="sp.gal.eyebrow">Ukázky práce</div><h2 class="sec-title" data-i18n="sp.gal.title">Vybrané<br><em>projekty</em></h2></div>
+    <a href="prace.html" class="btn btn-line" data-i18n="sp.allwork">Celé portfolio <span class="arr"></span></a>
+  </div>
+</section>
 
-
-<div id="ukazky"></div>
 <section class="ig-case" id="stylovej">
   <div class="ig-wrap">
     <div class="ig-text">
@@ -999,10 +1041,9 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
   <div class="ig-tpls"><figure class="tp"><img src="ig-stylovej-10.jpg" alt="STYLOVEJ - koncept Instagramu, Jaroslav Holý" loading="lazy" decoding="async"><figcaption class="tp-new"><span>Nově skladem</span><b>Oversize<br>mikina</b></figcaption></figure><figure class="tp"><img src="ig-stylovej-11.jpg" alt="STYLOVEJ - koncept Instagramu, Jaroslav Holý" loading="lazy" decoding="async"><figcaption class="tp-ootw"><span>Outfit týdne</span><ol><li>Top</li><li>Kalhoty</li><li>Boty</li></ol></figcaption></figure><figure class="tp tp-quote"><blockquote>Když jednoduchost<br>není nuda.<br><em>Je to styl.</em></blockquote><span class="tp-sign">STYLOVEJ</span></figure><figure class="tp"><img src="ig-stylovej-09.jpg" alt="STYLOVEJ - koncept Instagramu, Jaroslav Holý" loading="lazy" decoding="async"><figcaption class="tp-men"><b>Men</b><span>Úplet, co dýchá</span></figcaption></figure></div>
 </section>
 <section class="sec ig-proj">
-  <div class="sec-head"><div><div class="sec-eyebrow" data-i18n="pj.eyebrow">Další projekty</div><h2 class="sec-title" data-i18n="pj.title">Profily, které<br><em>jsem tvořil</em></h2></div></div>
   <article class="pj">
     <div class="pj-info">
-      <div class="pj-num">01</div>
+      <div class="pj-num">02</div>
       <h3 class="pj-name">Nia Tattooing</h3>
       <a class="pj-handle" href="https://www.instagram.com/nia.tattooing/" target="_blank" rel="noopener">@nia.tattooing</a>
       <div class="pj-type" data-i18n="pj.nia.type">Tatérské studio · Plzeň</div>
@@ -1014,7 +1055,7 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
   </article>
   <article class="pj rev">
     <div class="pj-info">
-      <div class="pj-num">02</div>
+      <div class="pj-num">03</div>
       <h3 class="pj-name">Yournia</h3>
       <a class="pj-handle" href="https://www.instagram.com/yournia.jewelry/" target="_blank" rel="noopener">@yournia.jewelry</a>
       <div class="pj-type" data-i18n="pj.yournia.type">Šperková značka</div>
@@ -1024,18 +1065,51 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
     </div>
     <div class="pj-grid"><div class="pj-t"><img src="ig-yournia-01.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-02.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-03.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-04.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-05.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-06.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-07.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-08.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-09.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div></div>
   </article>
-  <article class="pj pj-wide">
-    <div class="pj-info">
-      <div class="pj-num">03</div>
-      <h3 class="pj-name">WEDOG</h3>
-      <a class="pj-handle" href="https://www.instagram.com/wedog.cz/" target="_blank" rel="noopener">@wedog.cz</a>
-      <div class="pj-type" data-i18n="pj.wedog.type">Vlastní projekt · Ateliérové focení psů</div>
-      <p data-i18n="pj.wedog.desc">Můj vlastní projekt. Ateliérové portréty psů v momentě, kdy chytají pamlsek - čisté pozadí a velké emoce. Fotky i profil jsem dělal sám.</p>
-      <div class="pj-tags" data-i18n="pj.wedog.tags">Focení · Instagram · Vlastní značka</div>
-      <a class="pj-link" href="https://www.instagram.com/wedog.cz/" target="_blank" rel="noopener"><span data-i18n="pj.link">Profil na Instagramu</span> ↗</a>
+</section>
+<section class="ig-case wd" id="wedog">
+  <div class="ig-wrap">
+    <div class="ig-text">
+      <div class="sec-eyebrow" data-i18n="wd.eyebrow">Vlastní projekt · Koncept</div>
+      <h2 class="sec-title" data-i18n="wd.title">WEDOG<br><em>slovník psích emocí</em></h2>
+      <p data-i18n="wd.p1">WEDOG je můj vlastní projekt - ateliérové focení psů v Plzni. Fotím je ve chvíli, kdy chytají pamlsek, a každá fotka zachytí jiný výraz.</p>
+      <p data-i18n="wd.p2">Koncept z toho dělá seriál: každý portrét je heslo ve slovníku psích emocí s výslovností a krátkou definicí. Majitelé se v nich poznávají, sdílejí je a ve stories hádají výrazy. Feed tak nesbírá jen lajky, ale vede k rezervaci focení.</p>
+      <div class="ig-stats wd-pill">
+        <div><b>01</b><strong data-i18n="wd.k1t">Heslo týdne</strong><span data-i18n="wd.k1d">portrét + definice</span></div>
+        <div><b>02</b><strong data-i18n="wd.k2t">Hra</strong><span data-i18n="wd.k2d">hádej výraz ve stories</span></div>
+        <div><b>03</b><strong data-i18n="wd.k3t">Rezervace</strong><span data-i18n="wd.k3d">volné termíny ateliéru</span></div>
+      </div>
+      <div class="ig-sw"><i style="background:#2b2a2e"></i><i style="background:#c98a5e"></i><i style="background:#f2b8c4"></i><i style="background:#f4eee6"></i></div>
+      <div class="ig-tags" data-i18n="wd.tags">Myšlenka · Focení · Šablony · Stories</div>
+      <a href="kontakt.html?typ=socialni-site" class="btn btn-light" data-i18n="wd.cta">Chci koncept pro svou značku <span class="arr"></span></a>
+      <a class="pj-link wd-ig" href="https://www.instagram.com/wedog.cz/" target="_blank" rel="noopener">@wedog.cz ↗</a>
+      <div class="ig-note" data-i18n="wd.note">Koncept. Fotografie: Jaroslav Holý / WEDOG.</div>
     </div>
-    <div class="pj-grid"><div class="pj-t"><img src="ig-wedog-01.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-02.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-03.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-04.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-05.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-06.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-07.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-08.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-09.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-10.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div></div>
-  </article>
+    <div class="ig-phones">
+      <div class="phone ph-feed" aria-label="Náhled profilu WEDOG na Instagramu">
+        <div class="ph-screen">
+          <div class="pf-top"><span class="pf-user">wedog.cz</span><span class="pf-dots">···</span></div>
+          <div class="pf-head">
+            <div class="pf-av wd-av"><span class="wd-logo">WE<b>DOG</b></span></div>
+            <div class="pf-st"><div><b>208</b>příspěvků</div><div><b>1 435</b>sledujících</div><div><b>429</b>sleduje</div></div>
+          </div>
+          <div class="pf-bio"><b>WEDOG · ateliér Plzeň</b>Slovník psích emocí. Jedno heslo každý týden.<br><span>wedog.cz · rezervace</span></div>
+          <div class="pf-btns"><span>Sledovat</span><span>Zpráva</span></div>
+          <div class="pf-hl"><span class="hl"><i><img src="ig-wedog-01.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"></i>Slovník</span><span class="hl"><i><img src="ig-wedog-06.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"></i>Hádej</span><span class="hl"><i><img src="ig-wedog-09.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"></i>Termíny</span><span class="hl"><i><img src="ig-wedog-10.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"></i>Q&A</span></div>
+          <div class="pf-tabs"><i class="on"></i><i></i><i></i></div>
+          <div class="pf-grid"><div class="t"><img src="ig-wedog-01.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"><span class="wd-w">nadšení</span></div><div class="t wd-t-terra"><span class="wd-tt">Slovník<br>psích<br>emocí</span><span class="wd-tn">díl 01</span></div><div class="t"><img src="ig-wedog-03.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"><span class="wd-w">drzost</span></div><div class="t"><img src="ig-wedog-02.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"><span class="wd-w">zvědavost</span></div><div class="t"><img src="ig-wedog-07.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"><span class="wd-w">reflex</span></div><div class="t"><img src="ig-wedog-10.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="t"><img src="ig-wedog-05.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"><span class="wd-w">šok</span></div><div class="t"><img src="ig-wedog-08.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"><span class="wd-w">pozdrav</span></div><div class="t wd-t-dark"><span class="wd-tq">Jaký výraz má ten tvůj?</span><span class="wd-tn">Rezervuj ateliér →</span></div></div>
+        </div>
+      </div>
+      <div class="phone ph-story" aria-label="Ukázka stories WEDOG">
+        <div class="ph-screen">
+          <div class="st-bars"><i><b></b></i><i><b></b></i><i><b></b></i></div>
+          <div class="st-user"><span class="pf-av sm wd-av"><span class="wd-logo">WE<b>DOG</b></span></span>wedog.cz <em>1 h</em></div>
+          <div class="st-track"><div class="st"><img src="ig-wedog-05.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"><div class="st-top"><span class="st-kicker wd-k">Hádej výraz</span></div><div class="st-poll"><b>Co právě cítí?</b><span data-v="64" data-c="#f6d9c6">Šok</span><span>Lásku</span></div></div><div class="st"><img src="ig-wedog-07.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"><div class="st-top"><span class="st-kicker wd-k">Pamlsková výzva</span><span class="st-h">Chytí<br>to?</span></div><div class="st-poll wd-low"><b>Tipni si</b><span data-v="82" data-c="#f6d9c6">Chytí</span><span>Nechytí</span></div></div><div class="st"><img src="ig-wedog-09.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"><div class="st-top"><span class="st-kicker wd-k">Volné termíny</span><span class="st-h">Tvůj pes<br>je na řadě</span></div><span class="st-link">wedog.cz</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="reels-head ig-tpl-h" data-i18n="wd.tpl">Šablony příspěvků</div>
+  <div class="ig-tpls"><figure class="tp wd-card"><div class="wd-ph"><img src="ig-wedog-01.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"></div><figcaption><b>nadšení</b><span class="wd-pr">/nad·še·ní/ · podst. jm.</span><span class="wd-df">stav, kdy pamlsek letí přímo k tobě.</span></figcaption></figure><figure class="tp wd-card"><div class="wd-ph"><img src="ig-wedog-08.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"></div><figcaption><b>pozdrav</b><span class="wd-pr">/poz·drav/ · podst. jm.</span><span class="wd-df">tlapka nahoru, pamlsek dolů.</span></figcaption></figure><figure class="tp wd-guess"><img src="ig-wedog-02.jpg" alt="WEDOG - ateliérové focení psů, Jaroslav Holý" loading="lazy" decoding="async"><figcaption><b>?</b><span>Hádej plemeno.<br>Odpověď v komentářích.</span></figcaption></figure><figure class="tp wd-quote"><blockquote>Každý pes má výraz, který znáš jen ty.<br><em>My ho chytíme.</em></blockquote><span class="tp-sign">WEDOG · ateliér Plzeň</span></figure></div>
 </section>
 
 <div class="process">
@@ -1118,25 +1192,24 @@ v.addEventListener('error',function(){var u=v.getAttribute('src')||'';if(u&&u.in
 </body>
 </html>
 <script>
-(function(){
-  var box=document.querySelector('.ph-story');if(!box)return;
+document.querySelectorAll('.ph-story').forEach(function(box){
   var st=box.querySelectorAll('.st'),bars=box.querySelectorAll('.st-bars b'),i=0,D=4200,t0=null,raf,vis=false;
   function show(n){i=n;st.forEach(function(s,k){s.classList.toggle('on',k===n)});
     bars.forEach(function(b,k){b.style.width=k<n?'100%':'0%'});
     var p=st[n].querySelectorAll('.st-poll span');
     p.forEach(function(s){s.style.background=''});
-    if(p.length){setTimeout(function(){p[0].style.background='linear-gradient(90deg,#efe9e1 71%,#fff 0)';p[1].style.background='linear-gradient(90deg,#f3f3f3 29%,#fff 0)';},900)}
+    if(p.length===2){setTimeout(function(){p[0].style.background='linear-gradient(90deg,'+(p[0].dataset.c||'#efe9e1')+' '+(p[0].dataset.v||71)+'%,#fff 0)';p[1].style.background='linear-gradient(90deg,#f3f3f3 '+(100-(p[0].dataset.v||71))+'%,#fff 0)'},900)}
     t0=null}
   function tick(ts){if(!vis){raf=null;return}if(t0===null)t0=ts;var p=Math.min(1,(ts-t0)/D);bars[i].style.width=(p*100)+'%';
     if(p>=1)show((i+1)%st.length);raf=requestAnimationFrame(tick)}
   box.addEventListener('click',function(e){var r=box.getBoundingClientRect();show(e.clientX-r.left<r.width/3?(i+st.length-1)%st.length:(i+1)%st.length)});
   show(0);
   new IntersectionObserver(function(en){vis=en[0].isIntersecting;if(vis&&!raf){t0=null;raf=requestAnimationFrame(tick)}},{threshold:.2}).observe(box);
-})();
-(function(){
-  var f=document.querySelector('.ph-feed .ph-screen');if(!f||!('IntersectionObserver' in window))return;
+});
+document.querySelectorAll('.ph-feed .ph-screen').forEach(function(f){
+  if(!('IntersectionObserver' in window))return;
   var stop=false,tm;['wheel','touchstart','mousedown'].forEach(function(e){f.addEventListener(e,function(){stop=true},{passive:true})});
   function loop(){if(stop)return;var max=f.scrollHeight-f.clientHeight;f.scrollTo({top:f.scrollTop<max/2?max:0,behavior:'smooth'});tm=setTimeout(loop,4500)}
   new IntersectionObserver(function(en){clearTimeout(tm);if(en[0].isIntersecting)tm=setTimeout(loop,2200)},{threshold:.4}).observe(f);
-})();
+});
 </script>

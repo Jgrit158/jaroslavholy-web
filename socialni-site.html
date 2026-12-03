@@ -847,6 +847,26 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
   .tp-men{left:12px;right:12px;bottom:10px}.tp-men b{font-size:11vw}.tp-men span{display:none}
 }
 @media(prefers-reduced-motion:reduce){.st img{transition:none}}
+
+/* ===== IG PROJECTS ===== */
+.pj{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:center;padding:56px 0;border-top:1px solid var(--border)}
+.pj.rev{grid-template-columns:1.25fr 1fr}.pj.rev .pj-info{order:2}
+.pj-grid{width:100%;max-width:560px;justify-self:end}.pj.rev .pj-grid{justify-self:start}.pj-wide .pj-grid{max-width:none}
+.pj-num{font-size:10px;font-weight:500;letter-spacing:.22em;color:var(--mid);margin-bottom:20px}
+.pj-name{font-family:var(--font-display);font-size:clamp(40px,4.4vw,64px);font-weight:700;text-transform:uppercase;line-height:.92;letter-spacing:-.01em}
+.pj-handle{display:inline-block;margin:10px 0 18px;font-size:13px;color:var(--black);text-decoration:none;border-bottom:1px solid var(--border)}
+.pj-handle:hover{border-color:var(--black)}
+.pj-type{font-size:10px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--mid);margin-bottom:16px}
+.pj-info p{font-size:14px;font-weight:300;line-height:1.8;max-width:440px;margin-bottom:18px}
+.pj-tags{font-size:11px;letter-spacing:.06em;color:var(--mid);margin-bottom:24px}
+.pj-link{font-size:10px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--black);text-decoration:none;border-bottom:1px solid var(--black);padding-bottom:4px}
+.pj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.pj-wide .pj-grid{grid-template-columns:repeat(5,1fr)}
+.pj-t{aspect-ratio:4/5;overflow:hidden;background:var(--light)}
+.pj-t img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s ease}
+.pj-t:hover img{transform:scale(1.05)}
+@media(max-width:1000px){.pj,.pj.rev{grid-template-columns:1fr;gap:32px}.pj.rev .pj-info{order:0}.pj-grid{max-width:none}}
+@media(max-width:768px){.pj{padding:40px 0}.pj-wide .pj-grid{grid-template-columns:repeat(3,1fr)}.pj-wide .pj-t:nth-child(10){display:none}}
 </style>
 </head>
 <body>
@@ -931,26 +951,9 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
   </div>
 </section>
 
-<section class="sec" id="ukazky">
-  <div class="sec-head">
-    <div><div class="sec-eyebrow" data-i18n="sp.gal.eyebrow">Ukázky práce</div><h2 class="sec-title" data-i18n="sp.gal.title">Vybrané<br><em>projekty</em></h2></div>
-    <a href="prace.html" class="btn btn-line" data-i18n="sp.allwork">Celé portfolio <span class="arr"></span></a>
-  </div>
-  <div class="gallery">
-    <div class="g-item"><img src="yournia-4.jpg" alt="Yournia - Sociální sítě, Jaroslav Holý" loading="lazy"><div class="g-cap">Yournia</div></div>
-    <div class="g-item"><img src="city-moto-1.jpg" alt="City Moto - Sociální sítě, Jaroslav Holý" loading="lazy"><div class="g-cap">City Moto</div></div>
-    <div class="g-item"><img src="yournia-1.jpg" alt="Yournia - Sociální sítě, Jaroslav Holý" loading="lazy"><div class="g-cap">Yournia</div></div>
-    <div class="g-item"><img src="city-moto-2.jpg" alt="City Moto - Sociální sítě, Jaroslav Holý" loading="lazy"><div class="g-cap">City Moto</div></div>
-    <div class="g-item"><img src="yournia-3.jpg" alt="Yournia - Sociální sítě, Jaroslav Holý" loading="lazy"><div class="g-cap">Yournia</div></div>
-    <div class="g-item"><img src="city-moto-3.jpg" alt="City Moto - Sociální sítě, Jaroslav Holý" loading="lazy"><div class="g-cap">City Moto</div></div>
-  </div>
-  <div class="reels-head" data-i18n="sp.reels">Reels na výšku</div>
-  <div class="reels">
-    <button type="button" class="g-item g-vid g-reel" data-full="vid-energo-staif.mp4" data-poster="vid-energo-staif.jpg" aria-label="Přehrát video: Energo Štaif - reel"><video muted loop playsinline data-lazy preload="none" poster="vid-energo-staif.jpg" aria-label="Energo Štaif - reel"><source src="vid-energo-staif-loop.mp4" type="video/mp4"></video><span class="g-play" aria-hidden="true"></span><div class="g-cap">Energo Štaif - reel</div></button>
-    <button type="button" class="g-item g-vid g-reel" data-full="vid-pro-energo.mp4" data-poster="vid-pro-energo.jpg" aria-label="Přehrát video: Pro Energo - reel"><video muted loop playsinline data-lazy preload="none" poster="vid-pro-energo.jpg" aria-label="Pro Energo - reel"><source src="vid-pro-energo-loop.mp4" type="video/mp4"></video><span class="g-play" aria-hidden="true"></span><div class="g-cap">Pro Energo - reel</div></button>
-  </div>
-</section>
 
+
+<div id="ukazky"></div>
 <section class="ig-case" id="stylovej">
   <div class="ig-wrap">
     <div class="ig-text">
@@ -994,6 +997,45 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
   </div>
   <div class="reels-head ig-tpl-h" data-i18n="ig.tpl">Šablony příspěvků</div>
   <div class="ig-tpls"><figure class="tp"><img src="ig-stylovej-10.jpg" alt="STYLOVEJ - koncept Instagramu, Jaroslav Holý" loading="lazy" decoding="async"><figcaption class="tp-new"><span>Nově skladem</span><b>Oversize<br>mikina</b></figcaption></figure><figure class="tp"><img src="ig-stylovej-11.jpg" alt="STYLOVEJ - koncept Instagramu, Jaroslav Holý" loading="lazy" decoding="async"><figcaption class="tp-ootw"><span>Outfit týdne</span><ol><li>Top</li><li>Kalhoty</li><li>Boty</li></ol></figcaption></figure><figure class="tp tp-quote"><blockquote>Když jednoduchost<br>není nuda.<br><em>Je to styl.</em></blockquote><span class="tp-sign">STYLOVEJ</span></figure><figure class="tp"><img src="ig-stylovej-09.jpg" alt="STYLOVEJ - koncept Instagramu, Jaroslav Holý" loading="lazy" decoding="async"><figcaption class="tp-men"><b>Men</b><span>Úplet, co dýchá</span></figcaption></figure></div>
+</section>
+<section class="sec ig-proj">
+  <div class="sec-head"><div><div class="sec-eyebrow" data-i18n="pj.eyebrow">Další projekty</div><h2 class="sec-title" data-i18n="pj.title">Profily, které<br><em>jsem tvořil</em></h2></div></div>
+  <article class="pj">
+    <div class="pj-info">
+      <div class="pj-num">01</div>
+      <h3 class="pj-name">Nia Tattooing</h3>
+      <a class="pj-handle" href="https://www.instagram.com/nia.tattooing/" target="_blank" rel="noopener">@nia.tattooing</a>
+      <div class="pj-type" data-i18n="pj.nia.type">Tatérské studio · Plzeň</div>
+      <p data-i18n="pj.nia.desc">Instagram tatérky Nikol Řezníčkové, která se specializuje na jemné květinové motivy. Světlý feed v jednotných tónech nechává vyniknout samotnou práci.</p>
+      <div class="pj-tags" data-i18n="pj.nia.tags">Instagram · Obsah · Vizuální styl</div>
+      <a class="pj-link" href="https://www.instagram.com/nia.tattooing/" target="_blank" rel="noopener"><span data-i18n="pj.link">Profil na Instagramu</span> ↗</a>
+    </div>
+    <div class="pj-grid"><div class="pj-t"><img src="ig-nia-01.jpg" alt="Nia Tattooing - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-nia-02.jpg" alt="Nia Tattooing - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-nia-03.jpg" alt="Nia Tattooing - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-nia-04.jpg" alt="Nia Tattooing - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-nia-05.jpg" alt="Nia Tattooing - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-nia-06.jpg" alt="Nia Tattooing - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-nia-07.jpg" alt="Nia Tattooing - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-nia-08.jpg" alt="Nia Tattooing - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-nia-09.jpg" alt="Nia Tattooing - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div></div>
+  </article>
+  <article class="pj rev">
+    <div class="pj-info">
+      <div class="pj-num">02</div>
+      <h3 class="pj-name">Yournia</h3>
+      <a class="pj-handle" href="https://www.instagram.com/yournia.jewelry/" target="_blank" rel="noopener">@yournia.jewelry</a>
+      <div class="pj-type" data-i18n="pj.yournia.type">Šperková značka</div>
+      <p data-i18n="pj.yournia.desc">Šperky spojené se studiem Nia. Produktové fotky na přírodních materiálech v měkkém světle a jedna béžová paleta napříč celým profilem.</p>
+      <div class="pj-tags" data-i18n="pj.yournia.tags">Instagram · Produktové foto · E-shop</div>
+      <a class="pj-link" href="https://www.instagram.com/yournia.jewelry/" target="_blank" rel="noopener"><span data-i18n="pj.link">Profil na Instagramu</span> ↗</a>
+    </div>
+    <div class="pj-grid"><div class="pj-t"><img src="ig-yournia-01.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-02.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-03.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-04.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-05.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-06.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-07.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-08.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-yournia-09.jpg" alt="Yournia - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div></div>
+  </article>
+  <article class="pj pj-wide">
+    <div class="pj-info">
+      <div class="pj-num">03</div>
+      <h3 class="pj-name">WEDOG</h3>
+      <a class="pj-handle" href="https://www.instagram.com/wedog.cz/" target="_blank" rel="noopener">@wedog.cz</a>
+      <div class="pj-type" data-i18n="pj.wedog.type">Vlastní projekt · Ateliérové focení psů</div>
+      <p data-i18n="pj.wedog.desc">Můj vlastní projekt. Ateliérové portréty psů v momentě, kdy chytají pamlsek - čisté pozadí a velké emoce. Fotky i profil jsem dělal sám.</p>
+      <div class="pj-tags" data-i18n="pj.wedog.tags">Focení · Instagram · Vlastní značka</div>
+      <a class="pj-link" href="https://www.instagram.com/wedog.cz/" target="_blank" rel="noopener"><span data-i18n="pj.link">Profil na Instagramu</span> ↗</a>
+    </div>
+    <div class="pj-grid"><div class="pj-t"><img src="ig-wedog-01.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-02.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-03.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-04.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-05.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-06.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-07.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-08.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-09.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div><div class="pj-t"><img src="ig-wedog-10.jpg" alt="WEDOG - Instagram, Jaroslav Holý" loading="lazy" decoding="async"></div></div>
+  </article>
 </section>
 
 <div class="process">

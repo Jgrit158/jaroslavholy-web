@@ -86,7 +86,7 @@
      "name": "Kolik stojí web na míru?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Jednodušší prezentační web začíná na 15 000 Kč. Cena závisí na počtu stránek, jazykových mutacích a tom, jestli dodám i fotky a texty."
+      "text": "Prezentační web v balíčku Start začíná na 15 000 Kč. Balíček Business s vlastními fotkami a videem stojí od 35 000 Kč a redesign e-shopu na Shoptetu nebo Shopify od 25 000 Kč. Konečná cena záleží na rozsahu, nabídku pošlu do 24 hodin."
      }
     },
     {
@@ -582,6 +582,64 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
   .other{grid-template-columns:1fr}
   .other a{min-height:auto}
 }
+
+/* ===== WEBY 2026-12 ===== */
+.wb-stats{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;padding-top:28px;border-top:1px solid var(--border)}
+.wb-stat-n{font-family:var(--font-display);font-size:48px;font-weight:700;line-height:1;letter-spacing:-.01em}
+.wb-stat-l{font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--mid);margin-top:6px}
+.wb-stat-refs{flex:1 1 220px;font-size:12px;color:var(--mid);line-height:1.7}
+.pk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border)}
+.pk{background:var(--bg);padding:40px 32px;display:flex;flex-direction:column;gap:24px}
+.pk-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pk-badge{font-size:9px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;border:1px solid rgba(242,240,235,.4);padding:5px 10px}
+.pk-name{font-family:var(--font-display);font-size:40px;font-weight:700;text-transform:uppercase;line-height:.95;letter-spacing:-.01em}
+.pk-desc{font-size:13px;color:var(--mid);margin-top:10px;line-height:1.6}
+.pk-price{font-family:var(--font-display);font-size:48px;font-weight:700;line-height:1;letter-spacing:-.02em;margin-top:6px}
+.pk-list{border-top:1px solid var(--border)}
+.pk-li{display:flex;align-items:center;gap:14px;font-size:13px;font-weight:400;padding:14px 0;border-bottom:1px solid var(--border)}
+.pk-li::before{content:'';width:20px;height:1px;background:currentColor;flex-shrink:0}
+.pk .btn{margin-top:auto;justify-content:center}
+.pk.dark{background:var(--black);color:var(--white)}
+.pk.dark .benefit-num,.pk.dark .pk-desc,.pk.dark .sb-price-label{color:rgba(242,240,235,.6)}
+.pk.dark .pk-list,.pk.dark .pk-li{border-color:rgba(242,240,235,.15)}
+.pk.dark .btn{background:var(--white);color:var(--black);border-color:var(--white)}
+.pk.dark .btn:hover{opacity:.8}
+.wgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px 24px;align-items:start}
+.wproj{display:flex;flex-direction:column;gap:18px}
+.wtile{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:var(--black)}
+.wtile img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:transform .6s ease}
+.wtile:hover img{transform:scale(1.03)}
+.wcap{position:absolute;left:0;right:0;bottom:0;padding:56px 22px 18px;background:linear-gradient(transparent,rgba(10,10,10,.85));display:flex;flex-direction:column;gap:6px;color:#f2f0eb}
+.wname{font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase}
+.wtag{font-size:10px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:rgba(242,240,235,.7)}
+.wdesc{font-size:13px;color:var(--mid);line-height:1.7}
+.rq{display:grid;grid-template-columns:1fr 1.3fr;border-bottom:1px solid var(--border)}
+.rq-l{background:var(--black);color:var(--white);padding:96px 40px;display:flex;flex-direction:column;gap:28px}
+.rq-l .sec-eyebrow{color:rgba(242,240,235,.6);margin:0}
+.rq-title{font-family:var(--font-display);font-size:clamp(56px,6vw,88px);font-weight:700;text-transform:uppercase;line-height:.9;letter-spacing:-.01em}
+.rq-title em{font-weight:300;font-style:italic;display:block;color:rgba(242,240,235,.45)}
+.rq-desc{font-size:15px;line-height:1.75;color:rgba(242,240,235,.7);max-width:400px}
+.rq-contact{display:flex;flex-direction:column;gap:12px;font-size:13px;letter-spacing:.06em;margin-top:auto;padding-top:28px;border-top:1px solid rgba(242,240,235,.15)}
+.rq-contact a{color:var(--white);text-decoration:none}
+.rq-contact span{color:rgba(242,240,235,.6)}
+.rq-form{padding:96px 40px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-content:start}
+.rq-f{display:flex;flex-direction:column;gap:8px;font-size:10px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--mid)}
+.rq-f.full{grid-column:1 / -1}
+.rq-f input,.rq-f select,.rq-f textarea{background:transparent;border:none;border-bottom:1px solid rgba(10,10,10,.25);color:var(--black);font-family:var(--font-body);font-weight:300;font-size:16px;letter-spacing:0;text-transform:none;padding:12px 0;min-height:48px;border-radius:0;outline:none;cursor:none}
+.rq-f input:focus,.rq-f select:focus,.rq-f textarea:focus{border-bottom-color:var(--black)}
+.rq-f textarea{resize:vertical}
+.rq-foot{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.rq-foot span{font-size:12px;color:var(--mid)}
+.rq-foot .btn{border:none;cursor:none;font-family:var(--font-body)}
+@media(max-width:1024px){.pk-grid,.wgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){
+ .pk-grid,.wgrid,.rq,.rq-form{grid-template-columns:1fr}
+ .pk{padding:32px 20px}
+ .rq-l,.rq-form{padding:56px 20px}
+ .rq-f input,.rq-f select,.rq-f textarea,.rq-foot .btn{cursor:auto}
+ .rq-foot .btn{width:100%;justify-content:center}
+ .wb-stat-n{font-size:36px}
+}
 </style>
 </head>
 <body>
@@ -610,81 +668,106 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
 <header class="svc-header">
   <div class="ph-left">
     <div class="breadcrumb"><a href="index.html">JH</a><span class="sep">/</span><a href="sluzby.html" data-i18n="sp.bc">Služby</a><span class="sep">/</span><span>01</span></div>
-    <div class="ph-eyebrow"><span data-i18n="p.wb.nav">Weby, SEO &amp; e-shopy</span></div>
-    <h1 class="ph-title" data-i18n="p.wb.h1">Weby, SEO<br><em>& e-shopy</em></h1>
+    <div class="ph-eyebrow"><span data-i18n="wb2.eyebrow">Tvorba webů · E-shopy · SEO · Plzeň</span></div>
+    <h1 class="ph-title" data-i18n="wb2.h1">Weby, které<br><em>prodávají.</em></h1>
   </div>
   <div class="ph-right">
-    <p class="svc-lead" data-i18n="p.wb.lead">Weby na míru, které rychle načítají, dobře vypadají a Google je najde. Postavím nový web, vyladím SEO stávajícího nebo upravím váš e-shop na Shoptetu či Shopify - včetně fotek, které umím nafotit sám.</p>
-    <div class="svc-meta">
-      <div class="sb-price"><div class="sb-price-label" data-i18n="sp.price">Cena od</div><div class="sb-price-value">15 000 Kč</div></div>
-    </div>
+    <p class="svc-lead" data-i18n="wb2.lead">Web nebo e-shop na míru včetně fotek, videa a SEO. Všechno od jednoho člověka, bez přeposílání mezi agenturou, fotografem a programátorem.</p>
     <div class="svc-actions">
-      <a href="kontakt.html?typ=web-seo-shoptet" class="btn btn-dark" data-i18n="sp.cta">Nezávazně poptat <span class="arr"></span></a>
-      <a href="#ukazky" class="btn btn-line" data-i18n="sp.work">Ukázky práce</a>
+      <a href="#poptavka" class="btn btn-dark" data-i18n="wb2.cta1">Chci nabídku do 24 hodin <span class="arr"></span></a>
+      <a href="#ukazky" class="btn btn-line" data-i18n="wb2.cta2">Ukázky webů</a>
+    </div>
+    <div class="wb-stats">
+      <div><div class="wb-stat-n">20+</div><div class="wb-stat-l" data-i18n="wb2.stat1">let praxe</div></div>
+      <div><div class="wb-stat-n">150+</div><div class="wb-stat-l" data-i18n="wb2.stat2">klientů</div></div>
+      <div class="wb-stat-refs">Sony DADC, Metrostav, Billa, GXO, RE/MAX Pilsen, WTB</div>
     </div>
   </div>
 </header>
 
-<div class="svc-hero contain" style="background:#1a2238"><img src="kralovcovi-case-study.jpg" alt="Weby, SEO &amp; e-shopy - Jaroslav Holý Plzeň"></div>
-
 <section class="sec">
-  <div class="sec-eyebrow" data-i18n="sp.intro.eyebrow">O službě</div>
-  <div class="intro">
-    <h2 data-i18n="p.wb.intro_h">Web, který pracuje pro vaše podnikání</h2>
-    <div>
-      <p data-i18n="p.wb.intro_p1">Web je často první místo, kde vás zákazník potká. Pokud je pomalý, zastaralý nebo ho Google nezobrazuje, přicházíte o poptávky. Stavím weby, které jsou rychlé, přehledné na mobilu a technicky připravené pro vyhledávače.</p>
-      <p data-i18n="p.wb.intro_p2">U e-shopů na Shoptetu i Shopify upravím grafiku šablony, strukturu kategorií, bannery a produktové stránky - projekt e-shopu jsem vedl například pro značku WTB.eu. Protože fotím a natáčím, dostanete web i obsah od jednoho člověka - v jednotném stylu a bez fotobanky.</p>
-    </div>
-  </div>
-  <div class="benefits">
-    <div class="benefit"><div class="benefit-num">01</div><h3 class="benefit-title" data-i18n="p.wb.ben1t">Najde vás Google</h3><p class="benefit-desc" data-i18n="p.wb.ben1d">Technické SEO, rychlost, struktura a texty - web připravený na vyhledávání od prvního dne.</p></div>
-    <div class="benefit"><div class="benefit-num">02</div><h3 class="benefit-title" data-i18n="p.wb.ben2t">Design i obsah</h3><p class="benefit-desc" data-i18n="p.wb.ben2d">Web, fotky i video od jednoho člověka. Žádné fotobanky, ale vaše produkty a lidé.</p></div>
-    <div class="benefit"><div class="benefit-num">03</div><h3 class="benefit-title" data-i18n="p.wb.ben3t">Shoptet i Shopify</h3><p class="benefit-desc" data-i18n="p.wb.ben3d">Redesign e-shopu na platformě, kterou už máte - bez nutnosti stěhovat se jinam.</p></div>
+  <div class="sec-eyebrow" data-i18n="wb2.why.eyebrow">Proč se mnou</div>
+  <h2 class="sec-title" data-i18n="wb2.why.title">Jeden člověk,<br><em>celý výsledek</em></h2>
+  <div class="benefits" style="margin-top:56px">
+    <div class="benefit"><div class="benefit-num">01</div><h3 class="benefit-title" data-i18n="wb2.why1t">Web, foto i video najednou</h3><p class="benefit-desc" data-i18n="wb2.why1d">Fotky produktů a videa nafotím sám, takže web vypadá jako jeden celek, ne jako skládačka z fotobanky.</p></div>
+    <div class="benefit"><div class="benefit-num">02</div><h3 class="benefit-title" data-i18n="wb2.why2t">Najdou vás na Googlu</h3><p class="benefit-desc" data-i18n="wb2.why2d">SEO od začátku: struktura, metadata, rychlost. K tomu GA4, Search Console, Meta Pixel a měření poptávek i objednávek, takže web je připravený na kampaně.</p></div>
+    <div class="benefit"><div class="benefit-num">03</div><h3 class="benefit-title" data-i18n="wb2.why3t">Shoptet a Shopify bez stěhování</h3><p class="benefit-desc" data-i18n="wb2.why3d">Redesign e-shopu na platformě, kterou už máte: šablona, bannery, kategorie a produktové stránky.</p></div>
   </div>
 </section>
 
-<section class="sec">
-  <div class="inc-grid">
-    <div>
-      <div class="sec-eyebrow" data-i18n="sp.ben.eyebrow">Co získáte</div>
-      <h2 class="sec-title" data-i18n="sp.inc.title">Co je<br><em>v ceně</em></h2>
+<section class="sec" id="balicky">
+  <div class="sec-head">
+    <div><div class="sec-eyebrow" data-i18n="wb2.pr.eyebrow">Ceník</div><h2 class="sec-title" data-i18n="wb2.pr.title">Balíčky s jasnou<br><em>cenou</em></h2></div>
+    <p class="ph-desc" style="max-width:320px;font-size:13px" data-i18n="wb2.pr.note">Konečná cena podle rozsahu, nabídku pošlu do 24 hodin.</p>
+  </div>
+  <div class="pk-grid">
+    <div class="pk">
+      <div class="pk-top"><div class="benefit-num" style="margin:0">01</div></div>
+      <div><h3 class="pk-name" data-i18n="wb2.p1.name">Start</h3><p class="pk-desc" data-i18n="wb2.p1.desc">Prezentační web pro živnostníka nebo malou firmu</p></div>
+      <div><div class="sb-price-label" data-i18n="wb2.pr.from">Cena od</div><div class="pk-price">15 000 Kč</div></div>
+      <div class="pk-list"><div class="pk-li" data-i18n="wb2.p1.i1">Až 5 stránek, pro mobil i počítač</div><div class="pk-li" data-i18n="wb2.p1.i2">Základní SEO a Search Console</div><div class="pk-li" data-i18n="wb2.p1.i3">Kontaktní formulář</div><div class="pk-li" data-i18n="wb2.p1.i4">Předání s návodem</div></div>
+      <a href="#poptavka" class="btn btn-line" data-i18n="wb2.p1.cta">Chci Start</a>
     </div>
-    <div>
-      <div class="inc-list">
-        <div class="inc-item" data-i18n="p.wb.inc1">Web na míru - vlastní kód nebo Wix</div>
-        <div class="inc-item" data-i18n="p.wb.inc2">SEO optimalizace a technický audit</div>
-        <div class="inc-item" data-i18n="p.wb.inc3">Rychlost načítání a mobilní verze</div>
-        <div class="inc-item" data-i18n="p.wb.inc4">E-shopy na Shoptetu i Shopify</div>
-        <div class="inc-item" data-i18n="p.wb.inc5">Jazykové mutace (CZ · EN · DE)</div>
-        <div class="inc-item" data-i18n="p.wb.inc6">Analytika - GA4, Search Console a měření konverzí</div>
-      </div>
-      <div class="price-box">
-        <div><div class="sb-price-label" data-i18n="sp.price">Cena od</div><div class="sb-price-value">15 000 Kč</div><div class="sb-price-note" data-i18n="p.wb.price_note">SEO audit a úpravy Shoptetu dle rozsahu</div></div>
-        <a href="kontakt.html?typ=web-seo-shoptet" class="btn" data-i18n="sp.cta">Nezávazně poptat <span class="arr"></span></a>
-      </div>
+    <div class="pk dark">
+      <div class="pk-top"><div class="benefit-num" style="margin:0">02</div><span class="pk-badge" data-i18n="wb2.pr.top">Nejčastější</span></div>
+      <div><h3 class="pk-name" data-i18n="wb2.p2.name">Business</h3><p class="pk-desc" data-i18n="wb2.p2.desc">Web + vlastní fotky a video, který prodává</p></div>
+      <div><div class="sb-price-label" data-i18n="wb2.pr.from">Cena od</div><div class="pk-price">35 000 Kč</div></div>
+      <div class="pk-list"><div class="pk-li" data-i18n="wb2.p2.i1">Vše ze Start, až 10 stránek</div><div class="pk-li" data-i18n="wb2.p2.i2">Focení produktů, týmu nebo provozovny</div><div class="pk-li" data-i18n="wb2.p2.i3">Krátké video do úvodu webu</div><div class="pk-li" data-i18n="wb2.p2.i4">Poptávkový nebo rezervační formulář</div><div class="pk-li" data-i18n="wb2.p2.i5">Pokročilé SEO, GA4, měření konverzí</div><div class="pk-li" data-i18n="wb2.p2.i6">Napojení Meta Pixelu, příprava na kampaně</div><div class="pk-li" data-i18n="wb2.p2.i7">Jazyková verze navíc (EN / DE)</div></div>
+      <a href="#poptavka" class="btn" data-i18n="wb2.p2.cta">Chci Business</a>
+    </div>
+    <div class="pk">
+      <div class="pk-top"><div class="benefit-num" style="margin:0">03</div></div>
+      <div><h3 class="pk-name" data-i18n="wb2.p3.name">E-shop redesign</h3><p class="pk-desc" data-i18n="wb2.p3.desc">Shoptet nebo Shopify, bez přechodu na jinou platformu</p></div>
+      <div><div class="sb-price-label" data-i18n="wb2.pr.from">Cena od</div><div class="pk-price">25 000 Kč</div></div>
+      <div class="pk-list"><div class="pk-li" data-i18n="wb2.p3.i1">Grafika šablony, hlavička, bannery</div><div class="pk-li" data-i18n="wb2.p3.i2">Přehledné kategorie hned na úvodní stránce</div><div class="pk-li" data-i18n="wb2.p3.i3">Produktové stránky, které prodávají</div><div class="pk-li" data-i18n="wb2.p3.i4">SEO audit, rychlost, Search Console</div><div class="pk-li" data-i18n="wb2.p3.i5">Meta Pixel a příprava na kampaně</div><div class="pk-li" data-i18n="wb2.p3.i6">Produktové foto a video na přání</div></div>
+      <a href="#poptavka" class="btn btn-line" data-i18n="wb2.p3.cta">Chci redesign</a>
     </div>
   </div>
 </section>
 
 <section class="sec" id="ukazky">
   <div class="sec-head">
-    <div><div class="sec-eyebrow" data-i18n="sp.gal.eyebrow">Ukázky práce</div><h2 class="sec-title" data-i18n="sp.gal.title">Vybrané<br><em>projekty</em></h2></div>
-    <a href="ukazky-webu.html" class="btn btn-dark" data-i18n="ref.more">Všechny ukázky webů <span class="arr"></span></a>
+    <div><div class="sec-eyebrow" data-i18n="wb2.cs.eyebrow">Ukázky</div><h2 class="sec-title" data-i18n="wb2.cs.title">Weby, na kterých<br><em>jsem pracoval</em></h2></div>
+    <a href="ukazky-webu.html" class="btn btn-line" data-i18n="wb2.cs.all">Všechny ukázky webů <span class="arr"></span></a>
   </div>
-  <div class="gallery web">
-    <a href="ukazky-webu.html" class="g-item" style="display:block"><img src="web-wtb.jpg" alt="WTB.eu - Shopify - Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">WTB.eu - Shopify</div></a>
-    <a href="ukazky-webu.html" class="g-item contain" style="display:block"><img src="kralovcovi-case-study.jpg" alt="Královcovi - Shoptet - Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">Královcovi - Shoptet</div></a>
-    <a href="ukazky-webu.html" class="g-item" style="display:block"><img src="web-nadace.jpg" alt="Nadace pro transplantace kostní dřeně - Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">Nadace pro transplantace kostní dřeně</div></a>
-    <a href="ukazky-webu.html" class="g-item" style="display:block"><img src="web-nia.jpg" alt="Nia Tattooing - Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">Nia Tattooing</div></a>
-    <a href="ukazky-webu.html" class="g-item" style="display:block"><img src="web-fotbal.jpg" alt="Elite Football Academy - Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">Elite Football Academy</div></a>
-    <a href="ukazky-webu.html" class="g-item" style="display:block"><img src="web-steidl.jpg" alt="Josef Steidl - připravujeme - Weby, SEO &amp; e-shopy, Jaroslav Holý" loading="lazy"><div class="g-cap">Josef Steidl - připravujeme</div></a>
+  <div class="wgrid">
+    <article class="wproj">
+      <a href="ukazky-webu.html" class="wtile"><img src="web-wtb.jpg" alt="E-shop WTB.eu na Shopify" loading="lazy"><div class="wcap"><span class="wname">WTB.eu</span><span class="wtag" data-i18n="wb2.wtb.tag">Shopify · e-shop</span></div></a>
+      <p class="wdesc" data-i18n="wb2.wtb.desc">E-shop s cyklistickými komponenty, jehož projekt jsem vedl. Přehlednější procházení sortimentu a jednodušší cesta k objednávce. Produktové fotky a obsah dodávám sám.</p>
+      <div class="pk-list"><div class="pk-li" data-i18n="wb2.wtb.r1">Vyšší konverze e-shopu</div><div class="pk-li" data-i18n="wb2.wtb.r2">Přehlednější procházení produktů</div><div class="pk-li" data-i18n="wb2.wtb.r3">Lepší zákaznická cesta k objednávce</div></div>
+    </article>
+    <article class="wproj">
+      <a href="ukazky-webu.html" class="wtile"><img src="kralovcovi-case-study.jpg" alt="Redesign e-shopu Královcovi na Shoptetu" loading="lazy"><div class="wcap"><span class="wname">Královcovi</span><span class="wtag" data-i18n="wb2.kr.tag">Shoptet · redesign</span></div></a>
+      <p class="wdesc" data-i18n="wb2.kr.desc">Redesign a nastavení e-shopu s luxusně praženými ořechy. Čistý design, profesionální fotky a kategorie přehledně na úvodní stránce, bez zbytečného proklikávání.</p>
+      <div class="pk-list"><div class="pk-li" data-i18n="wb2.kr.r1">Vyšší konverze a více objednávek</div><div class="pk-li" data-i18n="wb2.kr.r2">Lepší uživatelský zážitek</div><div class="pk-li" data-i18n="wb2.kr.r3">Search Console a příprava na Meta Ads</div></div>
+    </article>
+    <article class="wproj">
+      <a href="ukazky-webu.html" class="wtile"><img src="web-nadace.jpg" alt="Web Nadace pro transplantace kostní dřeně" loading="lazy"><div class="wcap"><span class="wname">Nadace pro transplantace kostní dřeně</span><span class="wtag" data-i18n="wb2.nd.tag">Web · databáze dárců</span></div></a>
+      <p class="wdesc" data-i18n="wb2.nd.desc">Nový web s databází a dárcovskou sekcí, kde si přispěvatelé sami kontrolují dary. Při projektu jsem odhalil, že se pravidelným dárcům nestrhávaly platby. Opraveno.</p>
+      <div class="pk-list"><div class="pk-li" data-i18n="wb2.nd.r1">Vyšší konverze nových dárců</div><div class="pk-li" data-i18n="wb2.nd.r2">Opravené strhávání pravidelných darů</div><div class="pk-li" data-i18n="wb2.nd.r3">Automatické vystavování dokladů</div></div>
+    </article>
+    <article class="wproj">
+      <a href="ukazky-webu.html" class="wtile"><img src="web-nia.jpg" alt="Web tatérského studia Nia Tattooing" loading="lazy"><div class="wcap"><span class="wname">Nia Tattooing</span><span class="wtag" data-i18n="wb2.nia.tag">Web · Meta Ads</span></div></a>
+      <p class="wdesc" data-i18n="wb2.nia.desc">Nový web tatérského studia s jazykovými verzemi a rezervací volných návrhů. Kampaně na Facebooku a Instagramu přivádějí poptávky z Česka i ze zahraničí.</p>
+      <div class="pk-list"><div class="pk-li" data-i18n="wb2.nia.r1">Online booking volných návrhů</div><div class="pk-li" data-i18n="wb2.nia.r2">Jazykové verze pro zahraniční klienty</div><div class="pk-li" data-i18n="wb2.nia.r3">Meta Ads s reálnými poptávkami</div></div>
+    </article>
+    <article class="wproj">
+      <a href="ukazky-webu.html" class="wtile"><img src="web-fotbal.jpg" alt="Landing page Elite Football Academy" loading="lazy"><div class="wcap"><span class="wname">Elite Football Academy</span><span class="wtag" data-i18n="wb2.fb.tag">Landing page · registrace</span></div></a>
+      <p class="wdesc" data-i18n="wb2.fb.desc">Výrazná landing page fotbalového kempu pro hráče od 7 do 14 let. Program, trenéři a registrace na jedné stránce s jasnou výzvou k přihlášení.</p>
+      
+    </article>
+    <article class="wproj">
+      <a href="ukazky-webu.html" class="wtile"><img src="web-steidl.jpg" alt="Web realitního makléře Josefa Steidla" loading="lazy"><div class="wcap"><span class="wname">Josef Steidl</span><span class="wtag" data-i18n="wb2.st.tag">Realitní makléř · připravujeme</span></div></a>
+      <p class="wdesc" data-i18n="wb2.st.desc">Prémiový web realitního makléře s projekty od rezidencí v Plzni po investiční příležitosti v zahraničí. Spouštíme brzy.</p>
+      
+    </article>
   </div>
 </section>
 
-<div class="process">
+<div class="process" id="postup">
   <div class="process-header">
     <div class="sec-eyebrow" data-i18n="sp.proc.eyebrow">Postup</div>
-    <h2 class="sec-title" data-i18n="sp.proc.title">Jak probíhá<br><em>spolupráce</em></h2>
+    <h2 class="sec-title" data-i18n="wb2.proc.title">Od poptávky ke spuštění<br><em>ve 4 krocích</em></h2>
   </div>
   <div class="process-steps">
     <div class="process-step"><div class="ps-num">01</div><div class="ps-title" data-i18n="p.wb.proc1t">Analýza</div><div class="ps-desc" data-i18n="p.wb.proc1d">Projdu současný web nebo e-shop, konkurenci a klíčová slova.</div></div>
@@ -694,11 +777,45 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
   </div>
 </div>
 
+<section class="rq" id="poptavka">
+  <div class="rq-l">
+    <div class="sec-eyebrow" data-i18n="wb2.rq.eyebrow">Poptávka</div>
+    <h2 class="rq-title" data-i18n="wb2.rq.title">Pojďme<br><em>na to.</em></h2>
+    <p class="rq-desc" data-i18n="wb2.rq.desc">Napište pár řádků. Ozvu se do 24 hodin s návrhem postupu a cenou.</p>
+    <div class="rq-contact">
+      <a href="mailto:holy.jaroslav@gmail.com">holy.jaroslav@gmail.com</a>
+      <a href="tel:+420733120164">+420 733 120 164</a>
+      <span data-i18n="wb2.rq.area">Plzeň a celá ČR</span>
+    </div>
+  </div>
+  <form class="rq-form" action="https://formspree.io/f/mdaprvbv" method="POST">
+    <input type="hidden" name="_subject" value="Poptávka webu – jaroslavholy.cz">
+    <input type="hidden" name="typ" value="web-seo-shoptet">
+    <input type="hidden" name="zdroj" id="rqZdroj" value="tvorba-webu-seo">
+    <label class="rq-f"><span data-i18n="wb2.f.name">Jméno</span> <input type="text" name="jmeno" required autocomplete="name" placeholder="Jan Novák" data-i18n-ph="wb2.f.name.ph"></label>
+    <label class="rq-f"><span data-i18n="wb2.f.email">E-mail</span> <input type="email" name="email" required autocomplete="email" placeholder="jan@firma.cz"></label>
+    <label class="rq-f"><span data-i18n="wb2.f.phone">Telefon</span> <input type="tel" name="telefon" autocomplete="tel" placeholder="+420"></label>
+    <label class="rq-f"><span data-i18n="wb2.f.need">Co potřebujete</span> <select name="sluzba" id="rqSluzba">
+      <option value="novy-web" data-i18n-opt="wb2.f.o1">Nový web</option>
+      <option value="shoptet" data-i18n-opt="wb2.f.o2">E-shop Shoptet</option>
+      <option value="shopify" data-i18n-opt="wb2.f.o3">E-shop Shopify</option>
+      <option value="redesign" data-i18n-opt="wb2.f.o4">Redesign webu</option>
+      <option value="seo-audit" data-i18n-opt="wb2.f.o5">SEO audit</option>
+    </select></label>
+    <label class="rq-f full"><span data-i18n="wb2.f.url">Odkaz na současný web (pokud máte)</span> <input type="url" name="web" placeholder="https://"></label>
+    <label class="rq-f full"><span data-i18n="wb2.f.msg">Pár slov o projektu</span> <textarea name="zprava" rows="4" required placeholder="Co prodáváte, co vám na současném webu nefunguje…" data-i18n-ph="wb2.f.msg.ph"></textarea></label>
+    <div class="rq-foot">
+      <span data-i18n="wb2.f.note">Nezávazně, odpověď do 24 hodin.</span>
+      <button type="submit" class="btn btn-dark" data-i18n="wb2.f.send">Odeslat poptávku <span class="arr"></span></button>
+    </div>
+  </form>
+</section>
+
 <section class="sec">
   <div class="faq-grid">
     <div><div class="sec-eyebrow" data-i18n="sp.faq.eyebrow">FAQ</div><h2 class="sec-title" data-i18n="sp.faq.title">Časté<br><em>otázky</em></h2></div>
     <div class="faq-list">
-      <details class="faq-item" open><summary data-i18n="p.wb.faq1q">Kolik stojí web na míru?</summary><p class="faq-a" data-i18n="p.wb.faq1a">Jednodušší prezentační web začíná na 15 000 Kč. Cena závisí na počtu stránek, jazykových mutacích a tom, jestli dodám i fotky a texty.</p></details>
+      <details class="faq-item" open><summary data-i18n="p.wb.faq1q">Kolik stojí web na míru?</summary><p class="faq-a" data-i18n="p.wb.faq1a">Prezentační web v balíčku Start začíná na 15 000 Kč. Balíček Business s vlastními fotkami a videem stojí od 35 000 Kč a redesign e-shopu na Shoptetu nebo Shopify od 25 000 Kč. Konečná cena záleží na rozsahu, nabídku pošlu do 24 hodin.</p></details>
       <details class="faq-item"><summary data-i18n="p.wb.faq2q">Pracujete se Shoptetem i Shopify?</summary><p class="faq-a" data-i18n="p.wb.faq2a">Ano. Upravím grafiku šablony, hlavičku, bannery, kategorie i produktové stránky - bez stěhování na jinou platformu. Ukázkou je redesign e-shopu Královcovi na Shoptetu a e-shop WTB.eu na Shopify, jehož projekt jsem vedl.</p></details>
       <details class="faq-item"><summary data-i18n="p.wb.faq3q">Co zahrnuje SEO optimalizace?</summary><p class="faq-a" data-i18n="p.wb.faq3a">Technický audit, rychlost, strukturu nadpisů, meta popisy, strukturovaná data, interní prolinkování, sitemap a napojení na Google Search Console.</p></details>
       <details class="faq-item"><summary data-i18n="p.wb.faq4q">Pomůžete i s analytikou?</summary><p class="faq-a" data-i18n="p.wb.faq4a">Ano. Nastavím Google Analytics 4, Search Console a měření konverzí - poptávek, objednávek nebo kliků na telefon. Na přání posílám přehledný měsíční report: odkud chodí návštěvníci, co funguje a co zlepšit.</p></details>
@@ -719,11 +836,6 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.06);paddin
     <a href="socialni-site.html"><span class="o-num">06</span><span class="o-name" data-i18n="p.ss.nav">Sociální sítě</span><span class="o-desc" data-i18n="p.ss.card">Pravidelný foto a video obsah, reels a správa profilů.</span></a>
   </div>
 </section>
-
-<div class="cta-strip">
-  <div class="cs-title" data-i18n="cta.strip.title">Máte projekt?<br><em>Pojďme na to.</em></div>
-  <a href="kontakt.html?typ=web-seo-shoptet" class="cs-btn" data-i18n="cta.strip.btn">Nezávazně poptat <span class="arr"></span></a>
-</div>
 
 <div class="foot-svc">
   <div class="foot-svc-title" data-i18n="sp.bc">Služby</div>
@@ -756,6 +868,11 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.targ
 function close(){v.pause();v.removeAttribute('src');v.load();lb.classList.remove('open');document.body.style.overflow=''}
 document.querySelectorAll('.g-vid').forEach(function(b){b.addEventListener('click',function(){v.poster=b.dataset.poster||'';v.src=b.dataset.full;lb.classList.add('open');document.body.style.overflow='hidden';v.play().catch(function(){})})});
 v.addEventListener('error',function(){var u=v.getAttribute('src')||'';if(u&&u.indexOf('-loop')<0){v.src=u.replace('.mp4','-loop.mp4');v.play().catch(function(){})}});x.addEventListener('click',close);lb.addEventListener('click',function(e){if(e.target===lb)close()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))close()});})();
+</script>
+<script>
+(function(){var s=document.getElementById('rqSluzba'),m={'wb2.p1.cta':'novy-web','wb2.p2.cta':'novy-web','wb2.p3.cta':'redesign'};
+document.querySelectorAll('.pk .btn').forEach(function(b){b.addEventListener('click',function(){var v=m[b.getAttribute('data-i18n')];if(s&&v)s.value=v})});
+try{var q=new URLSearchParams(location.search),z=document.getElementById('rqZdroj');if(z&&q.get('utm_source'))z.value='tvorba-webu-seo | '+q.get('utm_source')+(q.get('utm_campaign')?' / '+q.get('utm_campaign'):'')}catch(e){}})();
 </script>
 <script src="lang-sluzby.js"></script>
 <script src="lang.js"></script>

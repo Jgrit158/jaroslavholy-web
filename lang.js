@@ -47,6 +47,12 @@ const TRANSLATIONS = {
 
     /* WORK - index */
     'work.eyebrow':      'Vybraná práce',
+    'work.title':        'Vybrané<br><em>projekty</em>',
+    'work.scroll':       'Posuňte',
+    'services.title':    'Co<br><em>dělám</em>',
+    'hero.h1.l1':        'Vizuální',
+    'hero.h1.l2':        'obsah,',
+    'hero.h1.l3':        'který',
     'work.link':         'Celé portfolio <span class="arr"></span>',
     'work.type.product': 'Produktová fotografie',
     'work.type.jewelry': 'Šperky & lifestyle',
@@ -157,7 +163,7 @@ const TRANSLATIONS = {
 
     /* PORTFOLIO PAGE */
     'portfolio.eyebrow': 'Portfolio',
-    'portfolio.desc':    'Vizuální obsah který prodává. Fotografie a video pro značky které chtějí být vidět.',
+    'portfolio.desc':    'Vizuální obsah, který prodává. Fotografie a video pro značky, které chtějí být vidět.',
     'filter.all':     'Vše',
     'filter.photo':   'Foto',
     'filter.video':   'Video',
@@ -244,6 +250,12 @@ const TRANSLATIONS = {
 
     /* WORK - index */
     'work.eyebrow':      'Selected work',
+    'work.title':        'Selected<br><em>work</em>',
+    'work.scroll':       'Scroll',
+    'services.title':    'What<br><em>I do</em>',
+    'hero.h1.l1':        'Visual',
+    'hero.h1.l2':        'stories',
+    'hero.h1.l3':        'that',
     'work.link':         'Full portfolio <span class="arr"></span>',
     'work.type.product': 'Product photography',
     'work.type.jewelry': 'Jewellery & lifestyle',
@@ -441,6 +453,12 @@ const TRANSLATIONS = {
 
     /* WORK - index */
     'work.eyebrow':      'Ausgewählte Arbeiten',
+    'work.title':        'Ausgewählte<br><em>Arbeiten</em>',
+    'work.scroll':       'Scrollen',
+    'services.title':    'Was<br><em>ich mache</em>',
+    'hero.h1.l1':        'Visual',
+    'hero.h1.l2':        'stories',
+    'hero.h1.l3':        'that',
     'work.link':         'Gesamtes Portfolio <span class="arr"></span>',
     'work.type.product': 'Produktfotografie',
     'work.type.jewelry': 'Schmuck & Lifestyle',

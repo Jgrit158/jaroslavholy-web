@@ -513,10 +513,10 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,0.06);paddi
   <div class="hero-top">
     <div class="hero-left">
       <span class="hero-tag" data-i18n="hero.tag">Weby · Video · Foto · Plzeň</span>
-      <h1 class="hero-title" aria-label="Visual stories that sell">
-        <span class="hl" aria-hidden="true"><span>Visual</span></span>
-        <span class="hl" aria-hidden="true"><span class="line-italic">stories</span></span>
-        <span class="hl" aria-hidden="true"><span>that <span class="rot" id="heroRot"><span class="rot-w">sell</span></span></span></span>
+      <h1 class="hero-title" id="heroTitle" aria-label="Vizuální obsah, který prodává">
+        <span class="hl" aria-hidden="true"><span data-i18n="hero.h1.l1">Vizuální</span></span>
+        <span class="hl" aria-hidden="true"><span class="line-italic" data-i18n="hero.h1.l2">obsah,</span></span>
+        <span class="hl" aria-hidden="true"><span><span data-i18n="hero.h1.l3">který</span> <span class="rot" id="heroRot"><span class="rot-w">prodává</span></span></span></span>
       </h1>
       <div class="hero-meta">
         <div class="hero-meta-item">
@@ -541,7 +541,7 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,0.06);paddi
           <source src="showreel.mp4" type="video/mp4">
         </video>
       </div>
-      <span class="hero-label-right">JH · Visual Studio · 2025</span>
+      <span class="hero-label-right">JH · Visual Studio</span>
     </div>
   </div>
   <div class="hero-bottom">
@@ -597,7 +597,7 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,0.06);paddi
       <!-- Intro panel -->
       <div class="work-intro">
         <span class="work-intro-eyebrow" data-i18n="work.eyebrow">Vybraná práce</span>
-        <h2 class="work-intro-title">Selected<br><em>work</em></h2>
+        <h2 class="work-intro-title" data-i18n="work.title">Vybrané<br><em>projekty</em></h2>
         <a href="prace.html" class="work-intro-link" data-i18n="work.link">Celé portfolio <span class="arr"></span></a>
       </div>
 
@@ -667,7 +667,7 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,0.06);paddi
     </div>
     <!-- Scroll hint -->
     <div class="work-scroll-hint" id="workHint">
-      Scroll <span class="hint-arrow">→</span>
+      <span data-i18n="work.scroll">Posuňte</span> <span class="hint-arrow">→</span>
     </div>
     <!-- Slide counter -->
     <div class="work-counter" id="workCounter">01 / 07</div>
@@ -677,7 +677,7 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,0.06);paddi
 <div class="section-header" id="sluzby">
   <div class="reveal">
     <div class="section-eyebrow" data-i18n="services.eyebrow">Služby</div>
-    <h2 class="section-title">What<br><em>I do</em></h2>
+    <h2 class="section-title" data-i18n="services.title">Co<br><em>dělám</em></h2>
   </div>
 </div>
 
@@ -943,11 +943,22 @@ if(burger && mobileNav){
 (function(){
   var rot=document.getElementById('heroRot'); if(!rot) return;
   var el=rot.querySelector('.rot-w');
-  var W=['sell','perform','convert','glow','drive','scale','deliver','win','stick','captivate','move','resonate','connect','stand out'];
+  var WL={
+    cs:['prodává','funguje','zaujme','přesvědčí','vydělává','září','roste','vyhrává','osloví','vyčnívá','baví','nadchne'],
+    en:['sell','perform','convert','glow','drive','scale','deliver','win','stick','captivate','move','resonate','connect','stand out'],
+    de:['sell','perform','convert','glow','drive','scale','deliver','win','stick','captivate','move','resonate','connect','stand out']
+  };
+  var AL={cs:'Vizuální obsah, který prodává',en:'Visual stories that sell',de:'Visual stories that sell'};
+  function lg(){var l=document.documentElement.lang||'cs';return WL[l]?l:'cs';}
+  var W=WL[lg()];
+  var ttl=document.getElementById('heroTitle');
   var m=document.createElement('span'); m.className='rot-m'; rot.appendChild(m);
   function width(w){m.textContent=w; return m.getBoundingClientRect().width;}
   function setW(w){rot.style.width=Math.ceil(width(w)+2)+'px';}
-  setW('sell');
+  var gen=0;
+  function sync(){W=WL[lg()];if(ttl)ttl.setAttribute('aria-label',AL[lg()]);}
+  sync(); el.textContent=W[0]; setW(W[0]);
+  new MutationObserver(function(){var before=W;sync();if(before!==W){gen++;i=0;el.getAnimations&&el.getAnimations().forEach(function(a){a.cancel()});el.textContent=W[0];setW(W[0]);var g=gen;setTimeout(function(){if(g===gen)loop(g)},2600);}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var i=0;
   function swap(w,dur,done){
@@ -959,18 +970,19 @@ if(burger && mobileNav){
       b.onfinish=function(){done&&done();};
     };
   }
-  /* fáze 1: automat - rychle, pak zpomaluje, končí na "sell" */
-  var steps=W.slice(1).concat(['sell']);
-  var s=0;
+  /* fáze 1: automat - rychle, pak zpomaluje, končí na prvním slově */
+  var steps=W.slice(1).concat([W[0]]);
+  var s=0, g0=gen;
   function spin(){
-    if(s>=steps.length){ i=0; setTimeout(loop,2600); return; }
+    if(g0!==gen) return;
+    if(s>=steps.length){ i=0; setTimeout(function(){loop(g0)},2600); return; }
     var p=s/(steps.length-1);
     var dur=70+Math.pow(p,2.4)*560;
     var w=steps[s++];
     swap(w,dur,function(){ setTimeout(spin, Math.pow(p,3)*180); });
   }
   /* fáze 2: klidné střídání */
-  function loop(){ i=(i+1)%W.length; swap(W[i],560,function(){ setTimeout(loop,2200); }); }
+  function loop(g){ if(g!==gen) return; i=(i+1)%W.length; swap(W[i],560,function(){ setTimeout(function(){loop(g)},2200); }); }
   if(document.fonts&&document.fonts.ready){document.fonts.ready.then(function(){setW(el.textContent); setTimeout(spin,1300);});}
   else setTimeout(spin,1300);
 })();

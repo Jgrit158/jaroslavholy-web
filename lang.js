@@ -72,6 +72,7 @@ const TRANSLATIONS = {
 
     /* TESTIMONIALS */
     'test.count':   '03 reference',
+    'test.title':   'Slovo<br><em>klientů</em>',
     'test.1.quote': '"Spolupráce probíhala od začátku až do konce naprosto profesionálně. Pan Holý přesně vystihl podstatu našich služeb."',
     'test.1.role':  'Retail Operations Manager',
     'test.2.quote': '"Opakovaně jsme využili jeho služeb. Dokonale zachytil naše požadavky a dokázal oslovit velké množství sledujících."',
@@ -275,6 +276,7 @@ const TRANSLATIONS = {
 
     /* TESTIMONIALS */
     'test.count':   '03 testimonials',
+    'test.title':   'Client<br><em>words</em>',
     'test.1.quote': '"The collaboration was completely professional from start to finish. Mr. Holý captured the essence of our services perfectly."',
     'test.1.role':  'Retail Operations Manager',
     'test.2.quote': '"We have used his services repeatedly. He perfectly captured our requirements and managed to reach a large number of followers."',
@@ -478,6 +480,7 @@ const TRANSLATIONS = {
 
     /* TESTIMONIALS */
     'test.count':   '03 Referenzen',
+    'test.title':   'Was Kunden<br><em>sagen</em>',
     'test.1.quote': '"Die Zusammenarbeit verlief von Anfang bis Ende absolut professionell. Herr Holý hat das Wesen unserer Dienstleistungen genau erfasst."',
     'test.1.role':  'Retail Operations Manager',
     'test.2.quote': '"Wir haben seine Dienste wiederholt in Anspruch genommen. Er hat unsere Anforderungen perfekt erfasst und konnte eine große Anzahl von Followern ansprechen."',
